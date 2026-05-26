@@ -1,0 +1,397 @@
+{
+  "system_id": "BB_line_24_trial3",
+  "topology": "line",
+  "number_of_blocks": 24,
+  "power_supply_block": "BB1",
+  "phase_label": "Task0 steady",
+  "cluster1_command": "CMD_LED_RED_HIGH",
+  "cluster2_command": "CMD_LED_RED_HIGH",
+  "total_current_A": 1.512,
+  "feed_to_last_mean_drop_V": 0.5519379641783484,
+  "feed_to_last_min_drop_V": 0.5463870000000002,
+  "health_status": "Normal",
+  "blocks": [
+    {
+      "block_id": "BB1",
+      "position": 1,
+      "cluster": "Cluster1",
+      "neighbors": [
+        "BB2"
+      ],
+      "observed": true,
+      "command": "CMD_LED_RED_HIGH",
+      "voltage_mean_V": 4.9450196098029275,
+      "voltage_min_V": 4.921973,
+      "voltage_max_V": 4.974034,
+      "voltage_span_V": 0.05206099999999925,
+      "state": "Active"
+    },
+    {
+      "block_id": "BB2",
+      "position": 2,
+      "cluster": "Cluster1",
+      "neighbors": [
+        "BB1",
+        "BB3"
+      ],
+      "observed": false,
+      "command": "CMD_LED_RED_HIGH",
+      "voltage_mean_V": null,
+      "voltage_min_V": null,
+      "voltage_max_V": null,
+      "voltage_span_V": null,
+      "state": "Active"
+    },
+    {
+      "block_id": "BB3",
+      "position": 3,
+      "cluster": "Cluster1",
+      "neighbors": [
+        "BB2",
+        "BB4"
+      ],
+      "observed": true,
+      "command": "CMD_LED_RED_HIGH",
+      "voltage_mean_V": 4.842566324983342,
+      "voltage_min_V": 4.821793,
+      "voltage_max_V": 4.877138,
+      "voltage_span_V": 0.05534499999999998,
+      "state": "Active"
+    },
+    {
+      "block_id": "BB4",
+      "position": 4,
+      "cluster": "Cluster1",
+      "neighbors": [
+        "BB3",
+        "BB5"
+      ],
+      "observed": false,
+      "command": "CMD_LED_RED_HIGH",
+      "voltage_mean_V": null,
+      "voltage_min_V": null,
+      "voltage_max_V": null,
+      "voltage_span_V": null,
+      "state": "Active"
+    },
+    {
+      "block_id": "BB5",
+      "position": 5,
+      "cluster": "Cluster1",
+      "neighbors": [
+        "BB4",
+        "BB6"
+      ],
+      "observed": false,
+      "command": "CMD_LED_RED_HIGH",
+      "voltage_mean_V": null,
+      "voltage_min_V": null,
+      "voltage_max_V": null,
+      "voltage_span_V": null,
+      "state": "Active"
+    },
+    {
+      "block_id": "BB6",
+      "position": 6,
+      "cluster": "Cluster1",
+      "neighbors": [
+        "BB5",
+        "BB7"
+      ],
+      "observed": true,
+      "command": "CMD_LED_RED_HIGH",
+      "voltage_mean_V": 4.718401617317989,
+      "voltage_min_V": 4.699114,
+      "voltage_max_V": 4.752981,
+      "voltage_span_V": 0.05386700000000033,
+      "state": "Active"
+    },
+    {
+      "block_id": "BB7",
+      "position": 7,
+      "cluster": "Cluster1",
+      "neighbors": [
+        "BB6",
+        "BB8"
+      ],
+      "observed": false,
+      "command": "CMD_LED_RED_HIGH",
+      "voltage_mean_V": null,
+      "voltage_min_V": null,
+      "voltage_max_V": null,
+      "voltage_span_V": null,
+      "state": "Active"
+    },
+    {
+      "block_id": "BB8",
+      "position": 8,
+      "cluster": "Cluster1",
+      "neighbors": [
+        "BB7",
+        "BB9"
+      ],
+      "observed": false,
+      "command": "CMD_LED_RED_HIGH",
+      "voltage_mean_V": null,
+      "voltage_min_V": null,
+      "voltage_max_V": null,
+      "voltage_span_V": null,
+      "state": "Active"
+    },
+    {
+      "block_id": "BB9",
+      "position": 9,
+      "cluster": "Cluster1",
+      "neighbors": [
+        "BB8",
+        "BB10"
+      ],
+      "observed": true,
+      "command": "CMD_LED_RED_HIGH",
+      "voltage_mean_V": 4.633858299849717,
+      "voltage_min_V": 4.61503,
+      "voltage_max_V": 4.665119,
+      "voltage_span_V": 0.05008899999999983,
+      "state": "Active"
+    },
+    {
+      "block_id": "BB10",
+      "position": 10,
+      "cluster": "Cluster1",
+      "neighbors": [
+        "BB9",
+        "BB11"
+      ],
+      "observed": false,
+      "command": "CMD_LED_RED_HIGH",
+      "voltage_mean_V": null,
+      "voltage_min_V": null,
+      "voltage_max_V": null,
+      "voltage_span_V": null,
+      "state": "Active"
+    },
+    {
+      "block_id": "BB11",
+      "position": 11,
+      "cluster": "Cluster1",
+      "neighbors": [
+        "BB10",
+        "BB12"
+      ],
+      "observed": false,
+      "command": "CMD_LED_RED_HIGH",
+      "voltage_mean_V": null,
+      "voltage_min_V": null,
+      "voltage_max_V": null,
+      "voltage_span_V": null,
+      "state": "Active"
+    },
+    {
+      "block_id": "BB12",
+      "position": 12,
+      "cluster": "Cluster1",
+      "neighbors": [
+        "BB11",
+        "BB13"
+      ],
+      "observed": true,
+      "command": "CMD_LED_RED_HIGH",
+      "voltage_mean_V": 4.552727473947923,
+      "voltage_min_V": 4.535215,
+      "voltage_max_V": 4.586618,
+      "voltage_span_V": 0.05140299999999964,
+      "state": "Active"
+    },
+    {
+      "block_id": "BB13",
+      "position": 13,
+      "cluster": "Cluster2",
+      "neighbors": [
+        "BB12",
+        "BB14"
+      ],
+      "observed": false,
+      "command": "CMD_LED_RED_HIGH",
+      "voltage_mean_V": null,
+      "voltage_min_V": null,
+      "voltage_max_V": null,
+      "voltage_span_V": null,
+      "state": "Active"
+    },
+    {
+      "block_id": "BB14",
+      "position": 14,
+      "cluster": "Cluster2",
+      "neighbors": [
+        "BB13",
+        "BB15"
+      ],
+      "observed": false,
+      "command": "CMD_LED_RED_HIGH",
+      "voltage_mean_V": null,
+      "voltage_min_V": null,
+      "voltage_max_V": null,
+      "voltage_span_V": null,
+      "state": "Active"
+    },
+    {
+      "block_id": "BB15",
+      "position": 15,
+      "cluster": "Cluster2",
+      "neighbors": [
+        "BB14",
+        "BB16"
+      ],
+      "observed": true,
+      "command": "CMD_LED_RED_HIGH",
+      "voltage_mean_V": 4.485372032231179,
+      "voltage_min_V": 4.468539,
+      "voltage_max_V": 4.521748,
+      "voltage_span_V": 0.05320899999999984,
+      "state": "Active"
+    },
+    {
+      "block_id": "BB16",
+      "position": 16,
+      "cluster": "Cluster2",
+      "neighbors": [
+        "BB15",
+        "BB17"
+      ],
+      "observed": false,
+      "command": "CMD_LED_RED_HIGH",
+      "voltage_mean_V": null,
+      "voltage_min_V": null,
+      "voltage_max_V": null,
+      "voltage_span_V": null,
+      "state": "Active"
+    },
+    {
+      "block_id": "BB17",
+      "position": 17,
+      "cluster": "Cluster2",
+      "neighbors": [
+        "BB16",
+        "BB18"
+      ],
+      "observed": false,
+      "command": "CMD_LED_RED_HIGH",
+      "voltage_mean_V": null,
+      "voltage_min_V": null,
+      "voltage_max_V": null,
+      "voltage_span_V": null,
+      "state": "Active"
+    },
+    {
+      "block_id": "BB18",
+      "position": 18,
+      "cluster": "Cluster2",
+      "neighbors": [
+        "BB17",
+        "BB19"
+      ],
+      "observed": true,
+      "command": "CMD_LED_RED_HIGH",
+      "voltage_mean_V": 4.437121041416181,
+      "voltage_min_V": 4.419763,
+      "voltage_max_V": 4.476422,
+      "voltage_span_V": 0.05665900000000068,
+      "state": "Active"
+    },
+    {
+      "block_id": "BB19",
+      "position": 19,
+      "cluster": "Cluster2",
+      "neighbors": [
+        "BB18",
+        "BB20"
+      ],
+      "observed": false,
+      "command": "CMD_LED_RED_HIGH",
+      "voltage_mean_V": null,
+      "voltage_min_V": null,
+      "voltage_max_V": null,
+      "voltage_span_V": null,
+      "state": "Active"
+    },
+    {
+      "block_id": "BB20",
+      "position": 20,
+      "cluster": "Cluster2",
+      "neighbors": [
+        "BB19",
+        "BB21"
+      ],
+      "observed": false,
+      "command": "CMD_LED_RED_HIGH",
+      "voltage_mean_V": null,
+      "voltage_min_V": null,
+      "voltage_max_V": null,
+      "voltage_span_V": null,
+      "state": "Active"
+    },
+    {
+      "block_id": "BB21",
+      "position": 21,
+      "cluster": "Cluster2",
+      "neighbors": [
+        "BB20",
+        "BB22"
+      ],
+      "observed": true,
+      "command": "CMD_LED_RED_HIGH",
+      "voltage_mean_V": 4.406394402221081,
+      "voltage_min_V": 4.390367,
+      "voltage_max_V": 4.44916,
+      "voltage_span_V": 0.05879299999999965,
+      "state": "Active"
+    },
+    {
+      "block_id": "BB22",
+      "position": 22,
+      "cluster": "Cluster2",
+      "neighbors": [
+        "BB21",
+        "BB23"
+      ],
+      "observed": false,
+      "command": "CMD_LED_RED_HIGH",
+      "voltage_mean_V": null,
+      "voltage_min_V": null,
+      "voltage_max_V": null,
+      "voltage_span_V": null,
+      "state": "Active"
+    },
+    {
+      "block_id": "BB23",
+      "position": 23,
+      "cluster": "Cluster2",
+      "neighbors": [
+        "BB22",
+        "BB24"
+      ],
+      "observed": false,
+      "command": "CMD_LED_RED_HIGH",
+      "voltage_mean_V": null,
+      "voltage_min_V": null,
+      "voltage_max_V": null,
+      "voltage_span_V": null,
+      "state": "Active"
+    },
+    {
+      "block_id": "BB24",
+      "position": 24,
+      "cluster": "Cluster2",
+      "neighbors": [
+        "BB23"
+      ],
+      "observed": true,
+      "command": "CMD_LED_RED_HIGH",
+      "voltage_mean_V": 4.393081645624579,
+      "voltage_min_V": 4.375586,
+      "voltage_max_V": 4.439306,
+      "voltage_span_V": 0.06372,
+      "state": "Active"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "lvm_file_path": "/home/ashokry/Documents/blinky-blocks-main/Datasets/19-03-2026Vlogs/LineMotif_34BB/trial1.lvm",
+  "_comment_selected_measurements": "Explicit DAQ/.lvm column -> physical BB id mapping. column_index is 1-based and refers to the i-th VOLTAGE column of the .lvm file (after the timestamp). bb_id is the physical BB whose voltage is being measured. bb_id=0 = feeder/global measurement, ignored by STM32 cluster decisions unless explicitly supported.",
+  "selected_measurements": [
+    {
+      "bb_id": 0,
+      "column_index": 1,
+      "label": "Feeder block voltage"
+    },
+    {
+      "bb_id": 3,
+      "column_index": 2,
+      "label": "BB3 voltage"
+    },
+    {
+      "bb_id": 6,
+      "column_index": 3,
+      "label": "BB6 voltage"
+    },
+     {
+      "bb_id": 9,
+      "column_index": 4,
+      "label": "BB9 voltage"
+    },
+      {
+      "bb_id": 12,
+      "column_index": 5,
+      "label": "BB12 voltage"
+    },
+      {
+      "bb_id": 15,
+      "column_index": 6,
+      "label": "BB15 voltage"
+    },
+      {
+      "bb_id": 18,
+      "column_index": 7,
+      "label": "BB18 voltage"
+    }
+  ],
+  "sampling_mode": "last_row",
+  "tail_sleep_seconds": 0.5,
+  "_comment_sampled_file": "sampled-file mode. Skip phase (in this order of precedence): start_time_seconds (rows whose .lvm timestamp is below this value are skipped) -> start_row (skip until this row index). Selection gate: if send_every_seconds_in_file is set, accept a row when its .lvm timestamp is at least that many seconds after the last accepted one; else fall back to send_every_n_rows. Cap with max_packets (0 = unlimited). min_send_interval_seconds is wall-clock rate-limit between real sends.",
+  "start_row": 1000,
+  "start_time_seconds": null,
+  "send_every_n_rows": 5000,
+  "send_every_seconds_in_file": null,
+  "max_packets": 12,
+  "min_send_interval_seconds": 15.0,
+  "send_enabled": true,
+  "apploader_command_template": "blinkyApploaderCLI -t -H {hex_packet} -q",
+  "packet": {
+    "start_byte": 170,
+    "message_type": 1,
+    "destination_id": 1,
+    "sequence_number_start": 0
+  },
+  "voltage_scale": 1000.0,
+  "voltage_clip_min_mv": 0,
+  "voltage_clip_max_mv": 65535
+}

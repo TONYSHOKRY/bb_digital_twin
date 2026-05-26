@@ -1,0 +1,57 @@
+{
+  "system_id": "BB_line_24_trial3",
+  "topology": "line",
+  "number_of_blocks": 24,
+  "power_supply_blocks": ["BB1"],
+
+  "clusters": {
+    "Cluster1": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "Cluster2": [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]
+  },
+
+  "measured_nodes": {
+    "Voltage_0": "BB1",
+    "Voltage_1": "BB3",
+    "Voltage_2": "BB6",
+    "Voltage_3": "BB9",
+    "Voltage_4": "BB12",
+    "Voltage_5": "BB15",
+    "Voltage_6": "BB18",
+    "Voltage_7": "BB21",
+    "Voltage_8": "BB24"
+  },
+
+  "command_currents_A": {
+    "CMD_No_LED": 0.023,
+    "CMD_LED_RED_HIGH": 0.063,
+    "CMD_LED_RED_MED": 0.043,
+    "CMD_LED_RED_LOW": 0.033,
+
+    "CMD_LED_BLUE_HIGH": 0.064,
+    "CMD_LED_BLUE_MED": 0.044,
+    "CMD_LED_BLUE_LOW": 0.034,
+
+    "CMD_LED_PURPLE_HIGH": 0.091,
+    "CMD_LED_PURPLE_MED": 0.071,
+    "CMD_LED_PURPLE_LOW": 0.045,
+
+    "CMD_LED_WHITE_HIGH": 0.170,
+    "CMD_LED_WHITE_MED": 0.116,
+    "CMD_LED_WHITE_LOW": 0.071
+  },
+
+  "thresholds": {
+    "warning_voltage": 4.35,
+    "risk_voltage": 2.9,
+    "crash_voltage": 2.8
+  },
+
+  "inference": {
+    "method": "linear_interpolation"
+  },
+
+  "data_sources": {
+    "lvm_file": "/home/ashokry/Documents/Blinky-blocks/Datasets/09-03-2026V_lvm/09_03_26/test_Trial3.lvm",
+    "phase_file": "/home/ashokry/Documents/Blinky-blocks/Datasets/09-03-2026V_lvm/09_03_26/phase intervalsT3"
+  }
+}

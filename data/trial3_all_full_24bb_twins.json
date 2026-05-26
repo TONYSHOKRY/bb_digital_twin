@@ -1,0 +1,7159 @@
+[
+  {
+    "system_id": "BB_line_24_trial3",
+    "topology": "line",
+    "number_of_blocks": 24,
+    "power_supply_block": "BB1",
+    "phase_label": "Idle0 steady",
+    "cluster1_command": "CMD_No_LED",
+    "cluster2_command": "CMD_No_LED",
+    "total_current_A": 0.552,
+    "feed_to_last_mean_drop_V": 0.2647315353296138,
+    "feed_to_last_min_drop_V": 0.2626029999999995,
+    "health_status": "Normal",
+    "blocks": [
+      {
+        "block_id": "BB1",
+        "position": 1,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB2"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.079310943087301,
+        "voltage_min_V": 5.065346,
+        "voltage_max_V": 5.13695,
+        "voltage_span_V": 0.07160399999999978,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB2",
+        "position": 2,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB1",
+          "BB3"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.054748856448645,
+        "voltage_min_V": 5.041122,
+        "voltage_max_V": 5.1159285,
+        "voltage_span_V": 0.07480650000000022,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB3",
+        "position": 3,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB2",
+          "BB4"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.03018676980999,
+        "voltage_min_V": 5.016898,
+        "voltage_max_V": 5.094907,
+        "voltage_span_V": 0.07800899999999977,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB4",
+        "position": 4,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB3",
+          "BB5"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.010217539707539,
+        "voltage_min_V": 4.997026,
+        "voltage_max_V": 5.080454666666666,
+        "voltage_span_V": 0.08342866666666637,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB5",
+        "position": 5,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB4",
+          "BB6"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.990248309605088,
+        "voltage_min_V": 4.9771540000000005,
+        "voltage_max_V": 5.0660023333333335,
+        "voltage_span_V": 0.08884833333333297,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB6",
+        "position": 6,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB5",
+          "BB7"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.970279079502637,
+        "voltage_min_V": 4.957282,
+        "voltage_max_V": 5.05155,
+        "voltage_span_V": 0.09426799999999957,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB7",
+        "position": 7,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB6",
+          "BB8"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.956815357907926,
+        "voltage_min_V": 4.94387,
+        "voltage_max_V": 5.041094,
+        "voltage_span_V": 0.09722399999999976,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB8",
+        "position": 8,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB7",
+          "BB9"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.943351636313216,
+        "voltage_min_V": 4.930458,
+        "voltage_max_V": 5.030638,
+        "voltage_span_V": 0.10017999999999994,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB9",
+        "position": 9,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB8",
+          "BB10"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.929887914718505,
+        "voltage_min_V": 4.917046,
+        "voltage_max_V": 5.020182,
+        "voltage_span_V": 0.10313600000000012,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB10",
+        "position": 10,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB9",
+          "BB11"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.916882839331077,
+        "voltage_min_V": 4.904181333333334,
+        "voltage_max_V": 5.010766333333334,
+        "voltage_span_V": 0.10658499999999993,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB11",
+        "position": 11,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB10",
+          "BB12"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.903877763943649,
+        "voltage_min_V": 4.8913166666666665,
+        "voltage_max_V": 5.001350666666666,
+        "voltage_span_V": 0.11003399999999974,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB12",
+        "position": 12,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB11",
+          "BB13"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.890872688556221,
+        "voltage_min_V": 4.878452,
+        "voltage_max_V": 4.991935,
+        "voltage_span_V": 0.11348299999999956,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB13",
+        "position": 13,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB12",
+          "BB14"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.880111257770805,
+        "voltage_min_V": 4.867832,
+        "voltage_max_V": 4.9836686666666665,
+        "voltage_span_V": 0.11583666666666659,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB14",
+        "position": 14,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB13",
+          "BB15"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.86934982698539,
+        "voltage_min_V": 4.8572120000000005,
+        "voltage_max_V": 4.975402333333333,
+        "voltage_span_V": 0.11819033333333273,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB15",
+        "position": 15,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB14",
+          "BB16"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.858588396199974,
+        "voltage_min_V": 4.846592,
+        "voltage_max_V": 4.967136,
+        "voltage_span_V": 0.12054399999999976,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB16",
+        "position": 16,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB15",
+          "BB17"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.850975633307064,
+        "voltage_min_V": 4.838928,
+        "voltage_max_V": 4.962154333333333,
+        "voltage_span_V": 0.12322633333333322,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB17",
+        "position": 17,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB16",
+          "BB18"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.843362870414152,
+        "voltage_min_V": 4.831264,
+        "voltage_max_V": 4.957172666666667,
+        "voltage_span_V": 0.12590866666666667,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB18",
+        "position": 18,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB17",
+          "BB19"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.835750107521242,
+        "voltage_min_V": 4.8236,
+        "voltage_max_V": 4.952191,
+        "voltage_span_V": 0.12859100000000012,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB19",
+        "position": 19,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB18",
+          "BB20"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.8308475824358785,
+        "voltage_min_V": 4.818892,
+        "voltage_max_V": 4.947647333333333,
+        "voltage_span_V": 0.12875533333333333,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB20",
+        "position": 20,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB19",
+          "BB21"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.825945057350515,
+        "voltage_min_V": 4.814184,
+        "voltage_max_V": 4.943103666666667,
+        "voltage_span_V": 0.12891966666666654,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB21",
+        "position": 21,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB20",
+          "BB22"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.821042532265152,
+        "voltage_min_V": 4.809476,
+        "voltage_max_V": 4.93856,
+        "voltage_span_V": 0.12908399999999975,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB22",
+        "position": 22,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB21",
+          "BB23"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.81888815742933,
+        "voltage_min_V": 4.807231666666667,
+        "voltage_max_V": 4.937410333333333,
+        "voltage_span_V": 0.13017866666666666,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB23",
+        "position": 23,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB22",
+          "BB24"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.816733782593509,
+        "voltage_min_V": 4.804987333333334,
+        "voltage_max_V": 4.936260666666667,
+        "voltage_span_V": 0.1312733333333327,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB24",
+        "position": 24,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB23"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.814579407757687,
+        "voltage_min_V": 4.802743,
+        "voltage_max_V": 4.935111,
+        "voltage_span_V": 0.1323679999999996,
+        "state": "Active"
+      }
+    ]
+  },
+  {
+    "system_id": "BB_line_24_trial3",
+    "topology": "line",
+    "number_of_blocks": 24,
+    "power_supply_block": "BB1",
+    "phase_label": "Task0 steady",
+    "cluster1_command": "CMD_LED_RED_HIGH",
+    "cluster2_command": "CMD_LED_RED_HIGH",
+    "total_current_A": 1.512,
+    "feed_to_last_mean_drop_V": 0.5519379641783484,
+    "feed_to_last_min_drop_V": 0.5463870000000002,
+    "health_status": "Normal",
+    "blocks": [
+      {
+        "block_id": "BB1",
+        "position": 1,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB2"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.9450196098029275,
+        "voltage_min_V": 4.921973,
+        "voltage_max_V": 4.974034,
+        "voltage_span_V": 0.05206099999999925,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB2",
+        "position": 2,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB1",
+          "BB3"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.893792967393135,
+        "voltage_min_V": 4.871883,
+        "voltage_max_V": 4.925586,
+        "voltage_span_V": 0.05370299999999961,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB3",
+        "position": 3,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB2",
+          "BB4"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.842566324983342,
+        "voltage_min_V": 4.821793,
+        "voltage_max_V": 4.877138,
+        "voltage_span_V": 0.05534499999999998,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB4",
+        "position": 4,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB3",
+          "BB5"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.801178089094891,
+        "voltage_min_V": 4.7809,
+        "voltage_max_V": 4.835752333333334,
+        "voltage_span_V": 0.054852333333333725,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB5",
+        "position": 5,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB4",
+          "BB6"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.75978985320644,
+        "voltage_min_V": 4.740007,
+        "voltage_max_V": 4.794366666666667,
+        "voltage_span_V": 0.054359666666666584,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB6",
+        "position": 6,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB5",
+          "BB7"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.718401617317989,
+        "voltage_min_V": 4.699114,
+        "voltage_max_V": 4.752981,
+        "voltage_span_V": 0.05386700000000033,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB7",
+        "position": 7,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB6",
+          "BB8"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.690220511495231,
+        "voltage_min_V": 4.671086,
+        "voltage_max_V": 4.723693666666667,
+        "voltage_span_V": 0.05260766666666683,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB8",
+        "position": 8,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB7",
+          "BB9"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.662039405672474,
+        "voltage_min_V": 4.643058,
+        "voltage_max_V": 4.694406333333333,
+        "voltage_span_V": 0.05134833333333333,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB9",
+        "position": 9,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB8",
+          "BB10"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.633858299849717,
+        "voltage_min_V": 4.61503,
+        "voltage_max_V": 4.665119,
+        "voltage_span_V": 0.05008899999999983,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB10",
+        "position": 10,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB9",
+          "BB11"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.606814691215785,
+        "voltage_min_V": 4.588425,
+        "voltage_max_V": 4.638952,
+        "voltage_span_V": 0.05052699999999977,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB11",
+        "position": 11,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB10",
+          "BB12"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.579771082581854,
+        "voltage_min_V": 4.56182,
+        "voltage_max_V": 4.612785,
+        "voltage_span_V": 0.050964999999999705,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB12",
+        "position": 12,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB11",
+          "BB13"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.552727473947923,
+        "voltage_min_V": 4.535215,
+        "voltage_max_V": 4.586618,
+        "voltage_span_V": 0.05140299999999964,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB13",
+        "position": 13,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB12",
+          "BB14"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.530275660042341,
+        "voltage_min_V": 4.512989666666667,
+        "voltage_max_V": 4.564994666666666,
+        "voltage_span_V": 0.05200499999999941,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB14",
+        "position": 14,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB13",
+          "BB15"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.507823846136761,
+        "voltage_min_V": 4.490764333333333,
+        "voltage_max_V": 4.543371333333333,
+        "voltage_span_V": 0.05260700000000007,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB15",
+        "position": 15,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB14",
+          "BB16"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.485372032231179,
+        "voltage_min_V": 4.468539,
+        "voltage_max_V": 4.521748,
+        "voltage_span_V": 0.05320899999999984,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB16",
+        "position": 16,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB15",
+          "BB17"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.46928836862618,
+        "voltage_min_V": 4.452280333333333,
+        "voltage_max_V": 4.506639333333333,
+        "voltage_span_V": 0.054358999999999824,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB17",
+        "position": 17,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB16",
+          "BB18"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.4532047050211805,
+        "voltage_min_V": 4.436021666666666,
+        "voltage_max_V": 4.491530666666667,
+        "voltage_span_V": 0.0555090000000007,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB18",
+        "position": 18,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB17",
+          "BB19"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.437121041416181,
+        "voltage_min_V": 4.419763,
+        "voltage_max_V": 4.476422,
+        "voltage_span_V": 0.05665900000000068,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB19",
+        "position": 19,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB18",
+          "BB20"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.426878828351148,
+        "voltage_min_V": 4.409964333333333,
+        "voltage_max_V": 4.467334666666667,
+        "voltage_span_V": 0.05737033333333397,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB20",
+        "position": 20,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB19",
+          "BB21"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.416636615286114,
+        "voltage_min_V": 4.400165666666667,
+        "voltage_max_V": 4.4582473333333335,
+        "voltage_span_V": 0.058081666666666365,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB21",
+        "position": 21,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB20",
+          "BB22"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.406394402221081,
+        "voltage_min_V": 4.390367,
+        "voltage_max_V": 4.44916,
+        "voltage_span_V": 0.05879299999999965,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB22",
+        "position": 22,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB21",
+          "BB23"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.401956816688914,
+        "voltage_min_V": 4.38544,
+        "voltage_max_V": 4.445875333333333,
+        "voltage_span_V": 0.060435333333333396,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB23",
+        "position": 23,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB22",
+          "BB24"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.397519231156746,
+        "voltage_min_V": 4.3805130000000005,
+        "voltage_max_V": 4.442590666666667,
+        "voltage_span_V": 0.062077666666666254,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB24",
+        "position": 24,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB23"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.393081645624579,
+        "voltage_min_V": 4.375586,
+        "voltage_max_V": 4.439306,
+        "voltage_span_V": 0.06372,
+        "state": "Active"
+      }
+    ]
+  },
+  {
+    "system_id": "BB_line_24_trial3",
+    "topology": "line",
+    "number_of_blocks": 24,
+    "power_supply_block": "BB1",
+    "phase_label": "NoLED1 steady",
+    "cluster1_command": "CMD_No_LED",
+    "cluster2_command": "CMD_No_LED",
+    "total_current_A": 0.552,
+    "feed_to_last_mean_drop_V": 0.1921030952868925,
+    "feed_to_last_min_drop_V": 0.19625499999999985,
+    "health_status": "Normal",
+    "blocks": [
+      {
+        "block_id": "BB1",
+        "position": 1,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB2"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.111864485655744,
+        "voltage_min_V": 5.07405,
+        "voltage_max_V": 5.136786,
+        "voltage_span_V": 0.06273600000000012,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB2",
+        "position": 2,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB1",
+          "BB3"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.094157904713122,
+        "voltage_min_V": 5.0531105,
+        "voltage_max_V": 5.117735,
+        "voltage_span_V": 0.06462449999999986,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB3",
+        "position": 3,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB2",
+          "BB4"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.076451323770501,
+        "voltage_min_V": 5.032171,
+        "voltage_max_V": 5.098684,
+        "voltage_span_V": 0.06651300000000049,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB4",
+        "position": 4,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB3",
+          "BB5"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.062140198087438,
+        "voltage_min_V": 5.018266333333333,
+        "voltage_max_V": 5.083520333333333,
+        "voltage_span_V": 0.06525400000000037,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB5",
+        "position": 5,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB4",
+          "BB6"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.047829072404377,
+        "voltage_min_V": 5.004361666666667,
+        "voltage_max_V": 5.068356666666667,
+        "voltage_span_V": 0.06399500000000025,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB6",
+        "position": 6,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB5",
+          "BB7"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.0335179467213145,
+        "voltage_min_V": 4.990457,
+        "voltage_max_V": 5.053193,
+        "voltage_span_V": 0.06273600000000012,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB7",
+        "position": 7,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB6",
+          "BB8"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.02368247643443,
+        "voltage_min_V": 4.981150666666667,
+        "voltage_max_V": 5.042408333333333,
+        "voltage_span_V": 0.06125766666666621,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB8",
+        "position": 8,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB7",
+          "BB9"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.013847006147546,
+        "voltage_min_V": 4.971844333333333,
+        "voltage_max_V": 5.0316236666666665,
+        "voltage_span_V": 0.059779333333333184,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB9",
+        "position": 9,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB8",
+          "BB10"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.004011535860661,
+        "voltage_min_V": 4.962538,
+        "voltage_max_V": 5.020839,
+        "voltage_span_V": 0.05830099999999927,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB10",
+        "position": 10,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB9",
+          "BB11"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.9945723613388004,
+        "voltage_min_V": 4.953724333333334,
+        "voltage_max_V": 5.0128466666666665,
+        "voltage_span_V": 0.05912233333333283,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB11",
+        "position": 11,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB10",
+          "BB12"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.98513318681694,
+        "voltage_min_V": 4.944910666666667,
+        "voltage_max_V": 5.004854333333333,
+        "voltage_span_V": 0.059943666666666395,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB12",
+        "position": 12,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB11",
+          "BB13"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.9756940122950795,
+        "voltage_min_V": 4.936097,
+        "voltage_max_V": 4.996862,
+        "voltage_span_V": 0.06076499999999996,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB13",
+        "position": 13,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB12",
+          "BB14"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.967889739071038,
+        "voltage_min_V": 4.929035,
+        "voltage_max_V": 4.986789,
+        "voltage_span_V": 0.05775400000000008,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB14",
+        "position": 14,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB13",
+          "BB15"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.960085465846996,
+        "voltage_min_V": 4.921973,
+        "voltage_max_V": 4.976716000000001,
+        "voltage_span_V": 0.05474300000000021,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB15",
+        "position": 15,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB14",
+          "BB16"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.952281192622954,
+        "voltage_min_V": 4.914911,
+        "voltage_max_V": 4.966643,
+        "voltage_span_V": 0.05173200000000033,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB16",
+        "position": 16,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB15",
+          "BB17"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.946681118852458,
+        "voltage_min_V": 4.910203,
+        "voltage_max_V": 4.961880333333333,
+        "voltage_span_V": 0.05167733333333313,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB17",
+        "position": 17,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB16",
+          "BB18"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.941081045081962,
+        "voltage_min_V": 4.905495,
+        "voltage_max_V": 4.957117666666667,
+        "voltage_span_V": 0.05162266666666682,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB18",
+        "position": 18,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB17",
+          "BB19"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.935480971311466,
+        "voltage_min_V": 4.900787,
+        "voltage_max_V": 4.952355,
+        "voltage_span_V": 0.051567999999999614,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB19",
+        "position": 19,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB18",
+          "BB20"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.931891424863378,
+        "voltage_min_V": 4.8977216666666665,
+        "voltage_max_V": 4.948851666666666,
+        "voltage_span_V": 0.051129999999999676,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB20",
+        "position": 20,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB19",
+          "BB21"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.928301878415288,
+        "voltage_min_V": 4.894656333333334,
+        "voltage_max_V": 4.9453483333333335,
+        "voltage_span_V": 0.05069199999999974,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB21",
+        "position": 21,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB20",
+          "BB22"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.9247123319672,
+        "voltage_min_V": 4.891591,
+        "voltage_max_V": 4.941845,
+        "voltage_span_V": 0.0502539999999998,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB22",
+        "position": 22,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB21",
+          "BB23"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.923062018101084,
+        "voltage_min_V": 4.886992333333334,
+        "voltage_max_V": 4.940148,
+        "voltage_span_V": 0.05315566666666616,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB23",
+        "position": 23,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB22",
+          "BB24"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.921411704234967,
+        "voltage_min_V": 4.882393666666666,
+        "voltage_max_V": 4.938451,
+        "voltage_span_V": 0.0560573333333334,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB24",
+        "position": 24,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB23"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.919761390368851,
+        "voltage_min_V": 4.877795,
+        "voltage_max_V": 4.936754,
+        "voltage_span_V": 0.05895899999999976,
+        "state": "Active"
+      }
+    ]
+  },
+  {
+    "system_id": "BB_line_24_trial3",
+    "topology": "line",
+    "number_of_blocks": 24,
+    "power_supply_block": "BB1",
+    "phase_label": "Task1 steady",
+    "cluster1_command": "CMD_LED_BLUE_HIGH",
+    "cluster2_command": "CMD_LED_BLUE_HIGH",
+    "total_current_A": 1.536,
+    "feed_to_last_mean_drop_V": 0.5869534174181847,
+    "feed_to_last_min_drop_V": 0.5790680000000004,
+    "health_status": "Warning",
+    "blocks": [
+      {
+        "block_id": "BB1",
+        "position": 1,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB2"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_BLUE_HIGH",
+        "voltage_mean_V": 4.927929790748185,
+        "voltage_min_V": 4.903908,
+        "voltage_max_V": 4.964673,
+        "voltage_span_V": 0.06076499999999996,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB2",
+        "position": 2,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB1",
+          "BB3"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_BLUE_HIGH",
+        "voltage_mean_V": 4.8737829326987505,
+        "voltage_min_V": 4.8507795,
+        "voltage_max_V": 4.9128585000000005,
+        "voltage_span_V": 0.06207900000000066,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB3",
+        "position": 3,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB2",
+          "BB4"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_BLUE_HIGH",
+        "voltage_mean_V": 4.819636074649315,
+        "voltage_min_V": 4.797651,
+        "voltage_max_V": 4.861044,
+        "voltage_span_V": 0.06339299999999959,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB4",
+        "position": 4,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB3",
+          "BB5"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_BLUE_HIGH",
+        "voltage_mean_V": 4.775514679358737,
+        "voltage_min_V": 4.754130666666667,
+        "voltage_max_V": 4.818618333333333,
+        "voltage_span_V": 0.0644876666666665,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB5",
+        "position": 5,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB4",
+          "BB6"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_BLUE_HIGH",
+        "voltage_mean_V": 4.731393284068159,
+        "voltage_min_V": 4.710610333333333,
+        "voltage_max_V": 4.776192666666667,
+        "voltage_span_V": 0.06558233333333341,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB6",
+        "position": 6,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB5",
+          "BB7"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_BLUE_HIGH",
+        "voltage_mean_V": 4.68727188877758,
+        "voltage_min_V": 4.66709,
+        "voltage_max_V": 4.733767,
+        "voltage_span_V": 0.06667700000000032,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB7",
+        "position": 7,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB6",
+          "BB8"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_BLUE_HIGH",
+        "voltage_mean_V": 4.65731487149301,
+        "voltage_min_V": 4.637419333333333,
+        "voltage_max_V": 4.703220333333333,
+        "voltage_span_V": 0.06580100000000044,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB8",
+        "position": 8,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB7",
+          "BB9"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_BLUE_HIGH",
+        "voltage_mean_V": 4.627357854208438,
+        "voltage_min_V": 4.607748666666667,
+        "voltage_max_V": 4.672673666666667,
+        "voltage_span_V": 0.06492500000000057,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB9",
+        "position": 9,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB8",
+          "BB10"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_BLUE_HIGH",
+        "voltage_mean_V": 4.5974008369238675,
+        "voltage_min_V": 4.578078,
+        "voltage_max_V": 4.642127,
+        "voltage_span_V": 0.06404900000000069,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB10",
+        "position": 10,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB9",
+          "BB11"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_BLUE_HIGH",
+        "voltage_mean_V": 4.568344962424868,
+        "voltage_min_V": 4.549666666666666,
+        "voltage_max_V": 4.610157333333333,
+        "voltage_span_V": 0.06049066666666736,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB11",
+        "position": 11,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB10",
+          "BB12"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_BLUE_HIGH",
+        "voltage_mean_V": 4.5392890879258685,
+        "voltage_min_V": 4.521255333333333,
+        "voltage_max_V": 4.5781876666666665,
+        "voltage_span_V": 0.05693233333333314,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB12",
+        "position": 12,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB11",
+          "BB13"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_BLUE_HIGH",
+        "voltage_mean_V": 4.5102332134268694,
+        "voltage_min_V": 4.492844,
+        "voltage_max_V": 4.546218,
+        "voltage_span_V": 0.05337399999999981,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB13",
+        "position": 13,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB12",
+          "BB14"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_BLUE_HIGH",
+        "voltage_mean_V": 4.486815786573154,
+        "voltage_min_V": 4.469742666666667,
+        "voltage_max_V": 4.521146,
+        "voltage_span_V": 0.05140333333333302,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB14",
+        "position": 14,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB13",
+          "BB15"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_BLUE_HIGH",
+        "voltage_mean_V": 4.463398359719438,
+        "voltage_min_V": 4.446641333333333,
+        "voltage_max_V": 4.496074,
+        "voltage_span_V": 0.049432666666667124,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB15",
+        "position": 15,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB14",
+          "BB16"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_BLUE_HIGH",
+        "voltage_mean_V": 4.439980932865723,
+        "voltage_min_V": 4.42354,
+        "voltage_max_V": 4.471002,
+        "voltage_span_V": 0.04746200000000034,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB16",
+        "position": 16,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB15",
+          "BB17"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_BLUE_HIGH",
+        "voltage_mean_V": 4.4230646609329645,
+        "voltage_min_V": 4.406351,
+        "voltage_max_V": 4.455838333333333,
+        "voltage_span_V": 0.04948733333333344,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB17",
+        "position": 17,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB16",
+          "BB18"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_BLUE_HIGH",
+        "voltage_mean_V": 4.406148389000206,
+        "voltage_min_V": 4.389162,
+        "voltage_max_V": 4.440674666666667,
+        "voltage_span_V": 0.05151266666666743,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB18",
+        "position": 18,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB17",
+          "BB19"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_BLUE_HIGH",
+        "voltage_mean_V": 4.389232117067448,
+        "voltage_min_V": 4.371973,
+        "voltage_max_V": 4.425511,
+        "voltage_span_V": 0.05353800000000053,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB19",
+        "position": 19,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB18",
+          "BB20"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_BLUE_HIGH",
+        "voltage_mean_V": 4.378102724476717,
+        "voltage_min_V": 4.361243666666667,
+        "voltage_max_V": 4.416314333333333,
+        "voltage_span_V": 0.05507066666666649,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB20",
+        "position": 20,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB19",
+          "BB21"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_BLUE_HIGH",
+        "voltage_mean_V": 4.366973331885985,
+        "voltage_min_V": 4.350514333333333,
+        "voltage_max_V": 4.407117666666667,
+        "voltage_span_V": 0.05660333333333423,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB21",
+        "position": 21,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB20",
+          "BB22"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_BLUE_HIGH",
+        "voltage_mean_V": 4.355843939295254,
+        "voltage_min_V": 4.339785,
+        "voltage_max_V": 4.397921,
+        "voltage_span_V": 0.05813600000000019,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB22",
+        "position": 22,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB21",
+          "BB23"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_BLUE_HIGH",
+        "voltage_mean_V": 4.350888083973503,
+        "voltage_min_V": 4.334803333333333,
+        "voltage_max_V": 4.394253333333333,
+        "voltage_span_V": 0.05945,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB23",
+        "position": 23,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB22",
+          "BB24"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_BLUE_HIGH",
+        "voltage_mean_V": 4.345932228651751,
+        "voltage_min_V": 4.329821666666667,
+        "voltage_max_V": 4.3905856666666665,
+        "voltage_span_V": 0.06076399999999982,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB24",
+        "position": 24,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB23"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_BLUE_HIGH",
+        "voltage_mean_V": 4.34097637333,
+        "voltage_min_V": 4.32484,
+        "voltage_max_V": 4.386918,
+        "voltage_span_V": 0.062077999999999633,
+        "state": "Active"
+      }
+    ]
+  },
+  {
+    "system_id": "BB_line_24_trial3",
+    "topology": "line",
+    "number_of_blocks": 24,
+    "power_supply_block": "BB1",
+    "phase_label": "NoLED2 steady",
+    "cluster1_command": "CMD_No_LED",
+    "cluster2_command": "CMD_No_LED",
+    "total_current_A": 0.552,
+    "feed_to_last_mean_drop_V": 0.19126833811475574,
+    "feed_to_last_min_drop_V": 0.2069289999999997,
+    "health_status": "Normal",
+    "blocks": [
+      {
+        "block_id": "BB1",
+        "position": 1,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB2"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.111755805327871,
+        "voltage_min_V": 5.058119,
+        "voltage_max_V": 5.134487,
+        "voltage_span_V": 0.07636800000000044,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB2",
+        "position": 2,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB1",
+          "BB3"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.094097599385246,
+        "voltage_min_V": 5.0348805,
+        "voltage_max_V": 5.115354,
+        "voltage_span_V": 0.08047350000000009,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB3",
+        "position": 3,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB2",
+          "BB4"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.076439393442621,
+        "voltage_min_V": 5.011642,
+        "voltage_max_V": 5.096221,
+        "voltage_span_V": 0.08457899999999974,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB4",
+        "position": 4,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB3",
+          "BB5"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.062225572404369,
+        "voltage_min_V": 4.997573,
+        "voltage_max_V": 5.080892666666666,
+        "voltage_span_V": 0.08331966666666624,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB5",
+        "position": 5,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB4",
+          "BB6"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.048011751366118,
+        "voltage_min_V": 4.983504,
+        "voltage_max_V": 5.065564333333334,
+        "voltage_span_V": 0.08206033333333362,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB6",
+        "position": 6,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB5",
+          "BB7"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.033797930327865,
+        "voltage_min_V": 4.969435,
+        "voltage_max_V": 5.050236,
+        "voltage_span_V": 0.08080100000000012,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB7",
+        "position": 7,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB6",
+          "BB8"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.02402175375683,
+        "voltage_min_V": 4.960731,
+        "voltage_max_V": 5.042845666666667,
+        "voltage_span_V": 0.08211466666666656,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB8",
+        "position": 8,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB7",
+          "BB9"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.014245577185793,
+        "voltage_min_V": 4.952027,
+        "voltage_max_V": 5.035455333333333,
+        "voltage_span_V": 0.083428333333333,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB9",
+        "position": 9,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB8",
+          "BB10"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.004469400614758,
+        "voltage_min_V": 4.943323,
+        "voltage_max_V": 5.028065,
+        "voltage_span_V": 0.08474199999999943,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB10",
+        "position": 10,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB9",
+          "BB11"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.995066906420765,
+        "voltage_min_V": 4.935385,
+        "voltage_max_V": 5.0194703333333335,
+        "voltage_span_V": 0.08408533333333335,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB11",
+        "position": 11,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB10",
+          "BB12"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.985664412226773,
+        "voltage_min_V": 4.927447,
+        "voltage_max_V": 5.010875666666666,
+        "voltage_span_V": 0.08342866666666637,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB12",
+        "position": 12,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB11",
+          "BB13"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.97626191803278,
+        "voltage_min_V": 4.919509,
+        "voltage_max_V": 5.002281,
+        "voltage_span_V": 0.08277200000000029,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB13",
+        "position": 13,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB12",
+          "BB14"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.9684366099726756,
+        "voltage_min_V": 4.912994666666666,
+        "voltage_max_V": 4.992044,
+        "voltage_span_V": 0.07904933333333375,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB14",
+        "position": 14,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB13",
+          "BB15"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.9606113019125715,
+        "voltage_min_V": 4.9064803333333336,
+        "voltage_max_V": 4.981807,
+        "voltage_span_V": 0.07532666666666632,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB15",
+        "position": 15,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB14",
+          "BB16"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.952785993852467,
+        "voltage_min_V": 4.899966,
+        "voltage_max_V": 4.97157,
+        "voltage_span_V": 0.07160399999999978,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB16",
+        "position": 16,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB15",
+          "BB17"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.947195568647547,
+        "voltage_min_V": 4.8937800000000005,
+        "voltage_max_V": 4.965986333333333,
+        "voltage_span_V": 0.07220633333333293,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB17",
+        "position": 17,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB16",
+          "BB18"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.941605143442626,
+        "voltage_min_V": 4.887594,
+        "voltage_max_V": 4.960402666666666,
+        "voltage_span_V": 0.07280866666666608,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB18",
+        "position": 18,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB17",
+          "BB19"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.936014718237705,
+        "voltage_min_V": 4.881408,
+        "voltage_max_V": 4.954819,
+        "voltage_span_V": 0.07341099999999923,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB19",
+        "position": 19,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB18",
+          "BB20"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.932427865437158,
+        "voltage_min_V": 4.875441,
+        "voltage_max_V": 4.951644,
+        "voltage_span_V": 0.07620299999999958,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB20",
+        "position": 20,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB19",
+          "BB21"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.92884101263661,
+        "voltage_min_V": 4.869474,
+        "voltage_max_V": 4.948468999999999,
+        "voltage_span_V": 0.07899499999999904,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB21",
+        "position": 21,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB20",
+          "BB22"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.925254159836063,
+        "voltage_min_V": 4.863507,
+        "voltage_max_V": 4.945294,
+        "voltage_span_V": 0.08178699999999939,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB22",
+        "position": 22,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB21",
+          "BB23"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.9236652622950805,
+        "voltage_min_V": 4.8594013333333335,
+        "voltage_max_V": 4.945622333333333,
+        "voltage_span_V": 0.08622099999999921,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB23",
+        "position": 23,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB22",
+          "BB24"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.922076364754098,
+        "voltage_min_V": 4.855295666666667,
+        "voltage_max_V": 4.945950666666667,
+        "voltage_span_V": 0.09065499999999993,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB24",
+        "position": 24,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB23"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.920487467213115,
+        "voltage_min_V": 4.85119,
+        "voltage_max_V": 4.946279,
+        "voltage_span_V": 0.09508899999999976,
+        "state": "Active"
+      }
+    ]
+  },
+  {
+    "system_id": "BB_line_24_trial3",
+    "topology": "line",
+    "number_of_blocks": 24,
+    "power_supply_block": "BB1",
+    "phase_label": "Task2 steady",
+    "cluster1_command": "CMD_LED_PURPLE_HIGH",
+    "cluster2_command": "CMD_LED_PURPLE_HIGH",
+    "total_current_A": 2.184,
+    "feed_to_last_mean_drop_V": 0.9874424109051843,
+    "feed_to_last_min_drop_V": 0.9748460000000003,
+    "health_status": "Warning",
+    "blocks": [
+      {
+        "block_id": "BB1",
+        "position": 1,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB2"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_PURPLE_HIGH",
+        "voltage_mean_V": 4.770454958750856,
+        "voltage_min_V": 4.738036,
+        "voltage_max_V": 4.856445,
+        "voltage_span_V": 0.11840899999999976,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB2",
+        "position": 2,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB1",
+          "BB3"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_PURPLE_HIGH",
+        "voltage_mean_V": 4.684863181070488,
+        "voltage_min_V": 4.653459,
+        "voltage_max_V": 4.7791755,
+        "voltage_span_V": 0.12571650000000023,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB3",
+        "position": 3,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB2",
+          "BB4"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_PURPLE_HIGH",
+        "voltage_mean_V": 4.599271403390122,
+        "voltage_min_V": 4.568882,
+        "voltage_max_V": 4.701906,
+        "voltage_span_V": 0.1330239999999998,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB4",
+        "position": 4,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB3",
+          "BB5"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_PURPLE_HIGH",
+        "voltage_mean_V": 4.528745455605655,
+        "voltage_min_V": 4.499687333333333,
+        "voltage_max_V": 4.642346,
+        "voltage_span_V": 0.1426586666666667,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB5",
+        "position": 5,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB4",
+          "BB6"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_PURPLE_HIGH",
+        "voltage_mean_V": 4.458219507821189,
+        "voltage_min_V": 4.430492666666667,
+        "voltage_max_V": 4.5827860000000005,
+        "voltage_span_V": 0.1522933333333336,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB6",
+        "position": 6,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB5",
+          "BB7"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_PURPLE_HIGH",
+        "voltage_mean_V": 4.387693560036722,
+        "voltage_min_V": 4.361298,
+        "voltage_max_V": 4.523226,
+        "voltage_span_V": 0.16192800000000052,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB7",
+        "position": 7,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB6",
+          "BB8"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_PURPLE_HIGH",
+        "voltage_mean_V": 4.337119065436419,
+        "voltage_min_V": 4.311373333333333,
+        "voltage_max_V": 4.484413666666667,
+        "voltage_span_V": 0.17304033333333368,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB8",
+        "position": 8,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB7",
+          "BB9"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_PURPLE_HIGH",
+        "voltage_mean_V": 4.286544570836116,
+        "voltage_min_V": 4.261448666666666,
+        "voltage_max_V": 4.445601333333333,
+        "voltage_span_V": 0.18415266666666685,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB9",
+        "position": 9,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB8",
+          "BB10"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_PURPLE_HIGH",
+        "voltage_mean_V": 4.235970076235813,
+        "voltage_min_V": 4.211524,
+        "voltage_max_V": 4.406789,
+        "voltage_span_V": 0.19526500000000002,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB10",
+        "position": 10,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB9",
+          "BB11"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_PURPLE_HIGH",
+        "voltage_mean_V": 4.1862178970162605,
+        "voltage_min_V": 4.162639666666666,
+        "voltage_max_V": 4.371261333333333,
+        "voltage_span_V": 0.2086216666666667,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB11",
+        "position": 11,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB10",
+          "BB12"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_PURPLE_HIGH",
+        "voltage_mean_V": 4.136465717796708,
+        "voltage_min_V": 4.113755333333334,
+        "voltage_max_V": 4.335733666666667,
+        "voltage_span_V": 0.2219783333333334,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB12",
+        "position": 12,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB11",
+          "BB13"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_PURPLE_HIGH",
+        "voltage_mean_V": 4.086713538577155,
+        "voltage_min_V": 4.064871,
+        "voltage_max_V": 4.300206,
+        "voltage_span_V": 0.23533500000000007,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB13",
+        "position": 13,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB12",
+          "BB14"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_PURPLE_HIGH",
+        "voltage_mean_V": 4.04436041048764,
+        "voltage_min_V": 4.022719666666667,
+        "voltage_max_V": 4.270864333333334,
+        "voltage_span_V": 0.24814466666666668,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB14",
+        "position": 14,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB13",
+          "BB15"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_PURPLE_HIGH",
+        "voltage_mean_V": 4.002007282398124,
+        "voltage_min_V": 3.9805683333333333,
+        "voltage_max_V": 4.2415226666666666,
+        "voltage_span_V": 0.2609543333333333,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB15",
+        "position": 15,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB14",
+          "BB16"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_PURPLE_HIGH",
+        "voltage_mean_V": 3.9596541543086086,
+        "voltage_min_V": 3.938417,
+        "voltage_max_V": 4.212181,
+        "voltage_span_V": 0.27376400000000034,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB16",
+        "position": 16,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB15",
+          "BB17"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_PURPLE_HIGH",
+        "voltage_mean_V": 3.9289532465486423,
+        "voltage_min_V": 3.9078166666666667,
+        "voltage_max_V": 4.191379,
+        "voltage_span_V": 0.2835623333333337,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB17",
+        "position": 17,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB16",
+          "BB18"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_PURPLE_HIGH",
+        "voltage_mean_V": 3.8982523387886756,
+        "voltage_min_V": 3.877216333333333,
+        "voltage_max_V": 4.170577,
+        "voltage_span_V": 0.2933606666666666,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB18",
+        "position": 18,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB17",
+          "BB19"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_PURPLE_HIGH",
+        "voltage_mean_V": 3.8675514310287094,
+        "voltage_min_V": 3.846616,
+        "voltage_max_V": 4.149775,
+        "voltage_span_V": 0.30315899999999996,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB19",
+        "position": 19,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB18",
+          "BB20"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_PURPLE_HIGH",
+        "voltage_mean_V": 3.847828144344237,
+        "voltage_min_V": 3.827182666666667,
+        "voltage_max_V": 4.136910666666667,
+        "voltage_span_V": 0.3097280000000002,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB20",
+        "position": 20,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB19",
+          "BB21"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_PURPLE_HIGH",
+        "voltage_mean_V": 3.8281048576597643,
+        "voltage_min_V": 3.807749333333333,
+        "voltage_max_V": 4.124046333333333,
+        "voltage_span_V": 0.31629700000000005,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB21",
+        "position": 21,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB20",
+          "BB22"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_PURPLE_HIGH",
+        "voltage_mean_V": 3.8083815709752917,
+        "voltage_min_V": 3.788316,
+        "voltage_max_V": 4.111182,
+        "voltage_span_V": 0.3228660000000003,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB22",
+        "position": 22,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB21",
+          "BB23"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_PURPLE_HIGH",
+        "voltage_mean_V": 3.799925229932085,
+        "voltage_min_V": 3.7799406666666666,
+        "voltage_max_V": 4.107131,
+        "voltage_span_V": 0.32719033333333325,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB23",
+        "position": 23,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB22",
+          "BB24"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_PURPLE_HIGH",
+        "voltage_mean_V": 3.791468888888878,
+        "voltage_min_V": 3.771565333333333,
+        "voltage_max_V": 4.10308,
+        "voltage_span_V": 0.33151466666666707,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB24",
+        "position": 24,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB23"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_PURPLE_HIGH",
+        "voltage_mean_V": 3.7830125478456713,
+        "voltage_min_V": 3.76319,
+        "voltage_max_V": 4.099029,
+        "voltage_span_V": 0.335839,
+        "state": "Active"
+      }
+    ]
+  },
+  {
+    "system_id": "BB_line_24_trial3",
+    "topology": "line",
+    "number_of_blocks": 24,
+    "power_supply_block": "BB1",
+    "phase_label": "NoLED3 steady",
+    "cluster1_command": "CMD_No_LED",
+    "cluster2_command": "CMD_No_LED",
+    "total_current_A": 0.552,
+    "feed_to_last_mean_drop_V": 0.18668526229508586,
+    "feed_to_last_min_drop_V": 0.20446600000000004,
+    "health_status": "Normal",
+    "blocks": [
+      {
+        "block_id": "BB1",
+        "position": 1,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB2"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.112176146516398,
+        "voltage_min_V": 5.010657,
+        "voltage_max_V": 5.132352,
+        "voltage_span_V": 0.12169499999999989,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB2",
+        "position": 2,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB1",
+          "BB3"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.094771431352464,
+        "voltage_min_V": 4.9810955,
+        "voltage_max_V": 5.1159289999999995,
+        "voltage_span_V": 0.13483349999999916,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB3",
+        "position": 3,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB2",
+          "BB4"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.077366716188529,
+        "voltage_min_V": 4.951534,
+        "voltage_max_V": 5.099506,
+        "voltage_span_V": 0.14797200000000021,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB4",
+        "position": 4,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB3",
+          "BB5"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.06356005054645,
+        "voltage_min_V": 4.937355666666666,
+        "voltage_max_V": 5.084287,
+        "voltage_span_V": 0.14693133333333375,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB5",
+        "position": 5,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB4",
+          "BB6"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.0497533849043705,
+        "voltage_min_V": 4.923177333333333,
+        "voltage_max_V": 5.069068,
+        "voltage_span_V": 0.1458906666666664,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB6",
+        "position": 6,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB5",
+          "BB7"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.0359467192622915,
+        "voltage_min_V": 4.908999,
+        "voltage_max_V": 5.053849,
+        "voltage_span_V": 0.14484999999999992,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB7",
+        "position": 7,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB6",
+          "BB8"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.026302747950818,
+        "voltage_min_V": 4.899857,
+        "voltage_max_V": 5.044433333333333,
+        "voltage_span_V": 0.1445763333333332,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB8",
+        "position": 8,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB7",
+          "BB9"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.016658776639344,
+        "voltage_min_V": 4.890715,
+        "voltage_max_V": 5.035017666666667,
+        "voltage_span_V": 0.14430266666666647,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB9",
+        "position": 9,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB8",
+          "BB10"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.00701480532787,
+        "voltage_min_V": 4.881573,
+        "voltage_max_V": 5.025602,
+        "voltage_span_V": 0.14402899999999974,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB10",
+        "position": 10,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB9",
+          "BB11"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.998055077185794,
+        "voltage_min_V": 4.873142333333334,
+        "voltage_max_V": 5.016186,
+        "voltage_span_V": 0.14304366666666635,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB11",
+        "position": 11,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB10",
+          "BB12"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.989095349043718,
+        "voltage_min_V": 4.8647116666666665,
+        "voltage_max_V": 5.0067699999999995,
+        "voltage_span_V": 0.14205833333333295,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB12",
+        "position": 12,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB11",
+          "BB13"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.980135620901642,
+        "voltage_min_V": 4.856281,
+        "voltage_max_V": 4.997354,
+        "voltage_span_V": 0.14107299999999956,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB13",
+        "position": 13,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB12",
+          "BB14"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.972516996584701,
+        "voltage_min_V": 4.849109666666667,
+        "voltage_max_V": 4.9896899999999995,
+        "voltage_span_V": 0.14058033333333242,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB14",
+        "position": 14,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB13",
+          "BB15"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.96489837226776,
+        "voltage_min_V": 4.841938333333333,
+        "voltage_max_V": 4.982026,
+        "voltage_span_V": 0.14008766666666705,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB15",
+        "position": 15,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB14",
+          "BB16"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.957279747950819,
+        "voltage_min_V": 4.834767,
+        "voltage_max_V": 4.974362,
+        "voltage_span_V": 0.1395949999999999,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB16",
+        "position": 16,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB15",
+          "BB17"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.951802012978141,
+        "voltage_min_V": 4.829621333333334,
+        "voltage_max_V": 4.968066666666667,
+        "voltage_span_V": 0.1384453333333333,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB17",
+        "position": 17,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB16",
+          "BB18"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.946324278005463,
+        "voltage_min_V": 4.824475666666666,
+        "voltage_max_V": 4.961771333333333,
+        "voltage_span_V": 0.1372956666666667,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB18",
+        "position": 18,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB17",
+          "BB19"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.940846543032785,
+        "voltage_min_V": 4.81933,
+        "voltage_max_V": 4.955476,
+        "voltage_span_V": 0.1361460000000001,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB19",
+        "position": 19,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB18",
+          "BB20"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.937266134562838,
+        "voltage_min_V": 4.8162096666666665,
+        "voltage_max_V": 4.952355666666667,
+        "voltage_span_V": 0.1361460000000001,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB20",
+        "position": 20,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB19",
+          "BB21"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.933685726092891,
+        "voltage_min_V": 4.813089333333333,
+        "voltage_max_V": 4.949235333333333,
+        "voltage_span_V": 0.1361460000000001,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB21",
+        "position": 21,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB20",
+          "BB22"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.930105317622945,
+        "voltage_min_V": 4.809969,
+        "voltage_max_V": 4.946115,
+        "voltage_span_V": 0.1361460000000001,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB22",
+        "position": 22,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB21",
+          "BB23"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.928567173155734,
+        "voltage_min_V": 4.808709666666666,
+        "voltage_max_V": 4.944418,
+        "voltage_span_V": 0.13570833333333354,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB23",
+        "position": 23,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB22",
+          "BB24"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.927029028688523,
+        "voltage_min_V": 4.807450333333334,
+        "voltage_max_V": 4.942721,
+        "voltage_span_V": 0.1352706666666661,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB24",
+        "position": 24,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB23"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.925490884221312,
+        "voltage_min_V": 4.806191,
+        "voltage_max_V": 4.941024,
+        "voltage_span_V": 0.13483299999999954,
+        "state": "Active"
+      }
+    ]
+  },
+  {
+    "system_id": "BB_line_24_trial3",
+    "topology": "line",
+    "number_of_blocks": 24,
+    "power_supply_block": "BB1",
+    "phase_label": "Task3 steady",
+    "cluster1_command": "CMD_LED_WHITE_HIGH",
+    "cluster2_command": "CMD_LED_RED_HIGH",
+    "total_current_A": 2.796,
+    "feed_to_last_mean_drop_V": 0.767374053356709,
+    "feed_to_last_min_drop_V": 0.7515000000000005,
+    "health_status": "Warning",
+    "blocks": [
+      {
+        "block_id": "BB1",
+        "position": 1,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB2"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_WHITE_HIGH",
+        "voltage_mean_V": 4.721179480544422,
+        "voltage_min_V": 4.686797,
+        "voltage_max_V": 4.851354,
+        "voltage_span_V": 0.1645569999999994,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB2",
+        "position": 2,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB1",
+          "BB3"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_WHITE_HIGH",
+        "voltage_mean_V": 4.629809869196724,
+        "voltage_min_V": 4.5977035,
+        "voltage_max_V": 4.773592,
+        "voltage_span_V": 0.17588850000000011,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB3",
+        "position": 3,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB2",
+          "BB4"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_WHITE_HIGH",
+        "voltage_mean_V": 4.538440257849026,
+        "voltage_min_V": 4.50861,
+        "voltage_max_V": 4.69583,
+        "voltage_span_V": 0.18721999999999994,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB4",
+        "position": 4,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB3",
+          "BB5"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_WHITE_HIGH",
+        "voltage_mean_V": 4.470644692969273,
+        "voltage_min_V": 4.442317,
+        "voltage_max_V": 4.625759333333333,
+        "voltage_span_V": 0.18344233333333282,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB5",
+        "position": 5,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB4",
+          "BB6"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_WHITE_HIGH",
+        "voltage_mean_V": 4.402849128089521,
+        "voltage_min_V": 4.376024,
+        "voltage_max_V": 4.555688666666667,
+        "voltage_span_V": 0.17966466666666658,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB6",
+        "position": 6,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB5",
+          "BB7"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_WHITE_HIGH",
+        "voltage_mean_V": 4.335053563209768,
+        "voltage_min_V": 4.309731,
+        "voltage_max_V": 4.485618,
+        "voltage_span_V": 0.17588699999999946,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB7",
+        "position": 7,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB6",
+          "BB8"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_WHITE_HIGH",
+        "voltage_mean_V": 4.292476999499015,
+        "voltage_min_V": 4.267963,
+        "voltage_max_V": 4.437554333333333,
+        "voltage_span_V": 0.16959133333333298,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB8",
+        "position": 8,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB7",
+          "BB9"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_WHITE_HIGH",
+        "voltage_mean_V": 4.249900435788261,
+        "voltage_min_V": 4.226195000000001,
+        "voltage_max_V": 4.389490666666667,
+        "voltage_span_V": 0.1632956666666665,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB9",
+        "position": 9,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB8",
+          "BB10"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_WHITE_HIGH",
+        "voltage_mean_V": 4.207323872077508,
+        "voltage_min_V": 4.184427,
+        "voltage_max_V": 4.341427,
+        "voltage_span_V": 0.15700000000000003,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB10",
+        "position": 10,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB9",
+          "BB11"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_WHITE_HIGH",
+        "voltage_mean_V": 4.174922250807186,
+        "voltage_min_V": 4.152512333333333,
+        "voltage_max_V": 4.304640333333333,
+        "voltage_span_V": 0.15212800000000026,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB11",
+        "position": 11,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB10",
+          "BB12"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_WHITE_HIGH",
+        "voltage_mean_V": 4.142520629536865,
+        "voltage_min_V": 4.120597666666667,
+        "voltage_max_V": 4.267853666666667,
+        "voltage_span_V": 0.1472560000000005,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB12",
+        "position": 12,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB11",
+          "BB13"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_WHITE_HIGH",
+        "voltage_mean_V": 4.110119008266543,
+        "voltage_min_V": 4.088683,
+        "voltage_max_V": 4.231067,
+        "voltage_span_V": 0.14238400000000073,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB13",
+        "position": 13,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB12",
+          "BB14"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.088250756346031,
+        "voltage_min_V": 4.067443333333333,
+        "voltage_max_V": 4.208951333333333,
+        "voltage_span_V": 0.14150799999999997,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB14",
+        "position": 14,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB13",
+          "BB15"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.066382504425518,
+        "voltage_min_V": 4.046203666666666,
+        "voltage_max_V": 4.186835666666667,
+        "voltage_span_V": 0.14063200000000098,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB15",
+        "position": 15,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB14",
+          "BB16"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.044514252505006,
+        "voltage_min_V": 4.024964,
+        "voltage_max_V": 4.16472,
+        "voltage_span_V": 0.1397560000000002,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB16",
+        "position": 16,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB15",
+          "BB17"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.028745737280095,
+        "voltage_min_V": 4.009417333333333,
+        "voltage_max_V": 4.149447,
+        "voltage_span_V": 0.14002966666666694,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB17",
+        "position": 17,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB16",
+          "BB18"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.012977222055185,
+        "voltage_min_V": 3.9938706666666666,
+        "voltage_max_V": 4.134174,
+        "voltage_span_V": 0.14030333333333322,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB18",
+        "position": 18,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB17",
+          "BB19"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 3.997208706830275,
+        "voltage_min_V": 3.978324,
+        "voltage_max_V": 4.118901,
+        "voltage_span_V": 0.14057699999999995,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB19",
+        "position": 19,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB18",
+          "BB20"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 3.9871241968102464,
+        "voltage_min_V": 3.968415666666667,
+        "voltage_max_V": 4.109266333333333,
+        "voltage_span_V": 0.14085066666666624,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB20",
+        "position": 20,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB19",
+          "BB21"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 3.9770396867902176,
+        "voltage_min_V": 3.9585073333333334,
+        "voltage_max_V": 4.099631666666667,
+        "voltage_span_V": 0.14112433333333385,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB21",
+        "position": 21,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB20",
+          "BB22"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 3.966955176770189,
+        "voltage_min_V": 3.948599,
+        "voltage_max_V": 4.089997,
+        "voltage_span_V": 0.14139800000000013,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB22",
+        "position": 22,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB21",
+          "BB23"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 3.962571926909364,
+        "voltage_min_V": 3.944165,
+        "voltage_max_V": 4.086274666666667,
+        "voltage_span_V": 0.14210966666666724,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB23",
+        "position": 23,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB22",
+          "BB24"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 3.9581886770485384,
+        "voltage_min_V": 3.939731,
+        "voltage_max_V": 4.082552333333333,
+        "voltage_span_V": 0.14282133333333302,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB24",
+        "position": 24,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB23"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 3.953805427187713,
+        "voltage_min_V": 3.935297,
+        "voltage_max_V": 4.07883,
+        "voltage_span_V": 0.14353300000000013,
+        "state": "Active"
+      }
+    ]
+  },
+  {
+    "system_id": "BB_line_24_trial3",
+    "topology": "line",
+    "number_of_blocks": 24,
+    "power_supply_block": "BB1",
+    "phase_label": "NoLED4 steady",
+    "cluster1_command": "CMD_No_LED",
+    "cluster2_command": "CMD_No_LED",
+    "total_current_A": 0.552,
+    "feed_to_last_mean_drop_V": 0.18649692725409395,
+    "feed_to_last_min_drop_V": 0.19001399999999968,
+    "health_status": "Normal",
+    "blocks": [
+      {
+        "block_id": "BB1",
+        "position": 1,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB2"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.1108330163934435,
+        "voltage_min_V": 5.074707,
+        "voltage_max_V": 5.131366,
+        "voltage_span_V": 0.05665899999999979,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB2",
+        "position": 2,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB1",
+          "BB3"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.093439916495898,
+        "voltage_min_V": 5.0545884999999995,
+        "voltage_max_V": 5.1144505,
+        "voltage_span_V": 0.05986200000000075,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB3",
+        "position": 3,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB2",
+          "BB4"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.076046816598352,
+        "voltage_min_V": 5.03447,
+        "voltage_max_V": 5.097535,
+        "voltage_span_V": 0.06306499999999993,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB4",
+        "position": 4,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB3",
+          "BB5"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.062194381489063,
+        "voltage_min_V": 5.0209486666666665,
+        "voltage_max_V": 5.0824256666666665,
+        "voltage_span_V": 0.061477000000000004,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB5",
+        "position": 5,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB4",
+          "BB6"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.048341946379774,
+        "voltage_min_V": 5.007427333333333,
+        "voltage_max_V": 5.067316333333333,
+        "voltage_span_V": 0.05988900000000008,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB6",
+        "position": 6,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB5",
+          "BB7"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.034489511270485,
+        "voltage_min_V": 4.993906,
+        "voltage_max_V": 5.052207,
+        "voltage_span_V": 0.05830100000000016,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB7",
+        "position": 7,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB6",
+          "BB8"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.024660054303275,
+        "voltage_min_V": 4.984435333333333,
+        "voltage_max_V": 5.04197,
+        "voltage_span_V": 0.05753466666666718,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB8",
+        "position": 8,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB7",
+          "BB9"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.014830597336065,
+        "voltage_min_V": 4.974964666666667,
+        "voltage_max_V": 5.031733,
+        "voltage_span_V": 0.05676833333333331,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB9",
+        "position": 9,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB8",
+          "BB10"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.005001140368854,
+        "voltage_min_V": 4.965494,
+        "voltage_max_V": 5.021496,
+        "voltage_span_V": 0.05600200000000033,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB10",
+        "position": 10,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB9",
+          "BB11"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.9960526308060125,
+        "voltage_min_V": 4.956735,
+        "voltage_max_V": 5.012135,
+        "voltage_span_V": 0.05539999999999967,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB11",
+        "position": 11,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB10",
+          "BB12"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.98710412124317,
+        "voltage_min_V": 4.947976,
+        "voltage_max_V": 5.0027740000000005,
+        "voltage_span_V": 0.05479800000000079,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB12",
+        "position": 12,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB11",
+          "BB13"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.978155611680328,
+        "voltage_min_V": 4.939217,
+        "voltage_max_V": 4.993413,
+        "voltage_span_V": 0.05419600000000013,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB13",
+        "position": 13,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB12",
+          "BB14"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.97063470081967,
+        "voltage_min_V": 4.931607666666666,
+        "voltage_max_V": 4.985749,
+        "voltage_span_V": 0.05414133333333382,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB14",
+        "position": 14,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB13",
+          "BB15"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.963113789959013,
+        "voltage_min_V": 4.9239983333333335,
+        "voltage_max_V": 4.978085,
+        "voltage_span_V": 0.054086666666666616,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB15",
+        "position": 15,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB14",
+          "BB16"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.955592879098355,
+        "voltage_min_V": 4.916389,
+        "voltage_max_V": 4.970421,
+        "voltage_span_V": 0.0540320000000003,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB16",
+        "position": 16,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB15",
+          "BB17"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.950173248975407,
+        "voltage_min_V": 4.91086,
+        "voltage_max_V": 4.965548666666667,
+        "voltage_span_V": 0.054688666666667274,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB17",
+        "position": 17,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB16",
+          "BB18"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.9447536188524595,
+        "voltage_min_V": 4.905331,
+        "voltage_max_V": 4.960676333333333,
+        "voltage_span_V": 0.05534533333333247,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB18",
+        "position": 18,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB17",
+          "BB19"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.939333988729511,
+        "voltage_min_V": 4.899802,
+        "voltage_max_V": 4.955804,
+        "voltage_span_V": 0.05600199999999944,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB19",
+        "position": 19,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB18",
+          "BB20"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.935857065232243,
+        "voltage_min_V": 4.896189000000001,
+        "voltage_max_V": 4.953614333333333,
+        "voltage_span_V": 0.05742533333333277,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB20",
+        "position": 20,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB19",
+          "BB21"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.932380141734974,
+        "voltage_min_V": 4.892576,
+        "voltage_max_V": 4.951424666666666,
+        "voltage_span_V": 0.058848666666666105,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB21",
+        "position": 21,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB20",
+          "BB22"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.928903218237706,
+        "voltage_min_V": 4.888963,
+        "voltage_max_V": 4.949235,
+        "voltage_span_V": 0.06027199999999944,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB22",
+        "position": 22,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB21",
+          "BB23"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.927380841871587,
+        "voltage_min_V": 4.887539666666667,
+        "voltage_max_V": 4.948742333333334,
+        "voltage_span_V": 0.061202666666666516,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB23",
+        "position": 23,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB22",
+          "BB24"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.925858465505469,
+        "voltage_min_V": 4.886116333333334,
+        "voltage_max_V": 4.948249666666666,
+        "voltage_span_V": 0.06213333333333271,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB24",
+        "position": 24,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB23"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.9243360891393495,
+        "voltage_min_V": 4.884693,
+        "voltage_max_V": 4.947757,
+        "voltage_span_V": 0.06306399999999979,
+        "state": "Active"
+      }
+    ]
+  },
+  {
+    "system_id": "BB_line_24_trial3",
+    "topology": "line",
+    "number_of_blocks": 24,
+    "power_supply_block": "BB1",
+    "phase_label": "Task4 steady",
+    "cluster1_command": "CMD_LED_RED_HIGH",
+    "cluster2_command": "CMD_LED_WHITE_HIGH",
+    "total_current_A": 2.796,
+    "feed_to_last_mean_drop_V": 1.0527056326820348,
+    "feed_to_last_min_drop_V": 1.0379079999999998,
+    "health_status": "Warning",
+    "blocks": [
+      {
+        "block_id": "BB1",
+        "position": 1,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB2"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.772395409736156,
+        "voltage_min_V": 4.73935,
+        "voltage_max_V": 4.822286,
+        "voltage_span_V": 0.08293600000000012,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB2",
+        "position": 2,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB1",
+          "BB3"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.688374043002675,
+        "voltage_min_V": 4.657564499999999,
+        "voltage_max_V": 4.7388580000000005,
+        "voltage_span_V": 0.08129350000000102,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB3",
+        "position": 3,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB2",
+          "BB4"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.604352676269194,
+        "voltage_min_V": 4.575779,
+        "voltage_max_V": 4.65543,
+        "voltage_span_V": 0.07965100000000014,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB4",
+        "position": 4,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB3",
+          "BB5"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.532226688098412,
+        "voltage_min_V": 4.504723333333334,
+        "voltage_max_V": 4.580870666666667,
+        "voltage_span_V": 0.07614733333333312,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB5",
+        "position": 5,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB4",
+          "BB6"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.4601006999276285,
+        "voltage_min_V": 4.433667666666667,
+        "voltage_max_V": 4.506311333333334,
+        "voltage_span_V": 0.072643666666667,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB6",
+        "position": 6,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB5",
+          "BB7"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.387974711756846,
+        "voltage_min_V": 4.362612,
+        "voltage_max_V": 4.431752,
+        "voltage_span_V": 0.06913999999999998,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB7",
+        "position": 7,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB6",
+          "BB8"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.332960175267206,
+        "voltage_min_V": 4.308253333333334,
+        "voltage_max_V": 4.374382000000001,
+        "voltage_span_V": 0.06612866666666672,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB8",
+        "position": 8,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB7",
+          "BB9"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.277945638777565,
+        "voltage_min_V": 4.253894666666667,
+        "voltage_max_V": 4.317012,
+        "voltage_span_V": 0.06311733333333347,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB9",
+        "position": 9,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB8",
+          "BB10"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.222931102287925,
+        "voltage_min_V": 4.199536,
+        "voltage_max_V": 4.259642,
+        "voltage_span_V": 0.060106000000000215,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB10",
+        "position": 10,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB9",
+          "BB11"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.167489489562471,
+        "voltage_min_V": 4.145067666666667,
+        "voltage_max_V": 4.202436666666667,
+        "voltage_span_V": 0.05736900000000045,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB11",
+        "position": 11,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB10",
+          "BB12"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.112047876837017,
+        "voltage_min_V": 4.0905993333333335,
+        "voltage_max_V": 4.145231333333333,
+        "voltage_span_V": 0.05463199999999979,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB12",
+        "position": 12,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB11",
+          "BB13"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.056606264111563,
+        "voltage_min_V": 4.036131,
+        "voltage_max_V": 4.088026,
+        "voltage_span_V": 0.051895000000000024,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB13",
+        "position": 13,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB12",
+          "BB14"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_WHITE_HIGH",
+        "voltage_mean_V": 4.006176403751952,
+        "voltage_min_V": 3.986206666666667,
+        "voltage_max_V": 4.037609,
+        "voltage_span_V": 0.051402333333332884,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB14",
+        "position": 14,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB13",
+          "BB15"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_WHITE_HIGH",
+        "voltage_mean_V": 3.955746543392341,
+        "voltage_min_V": 3.936282333333333,
+        "voltage_max_V": 3.987192,
+        "voltage_span_V": 0.05090966666666663,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB15",
+        "position": 15,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB14",
+          "BB16"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_WHITE_HIGH",
+        "voltage_mean_V": 3.90531668303273,
+        "voltage_min_V": 3.886358,
+        "voltage_max_V": 3.936775,
+        "voltage_span_V": 0.050416999999999934,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB16",
+        "position": 16,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB15",
+          "BB17"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_WHITE_HIGH",
+        "voltage_mean_V": 3.870722789078148,
+        "voltage_min_V": 3.8521993333333335,
+        "voltage_max_V": 3.90185,
+        "voltage_span_V": 0.04965066666666651,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB17",
+        "position": 17,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB16",
+          "BB18"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_WHITE_HIGH",
+        "voltage_mean_V": 3.8361288951235664,
+        "voltage_min_V": 3.8180406666666666,
+        "voltage_max_V": 3.8669249999999997,
+        "voltage_span_V": 0.048884333333333085,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB18",
+        "position": 18,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB17",
+          "BB19"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_WHITE_HIGH",
+        "voltage_mean_V": 3.8015350011689844,
+        "voltage_min_V": 3.783882,
+        "voltage_max_V": 3.832,
+        "voltage_span_V": 0.04811799999999966,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB19",
+        "position": 19,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB18",
+          "BB20"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_WHITE_HIGH",
+        "voltage_mean_V": 3.781586517089716,
+        "voltage_min_V": 3.763846666666667,
+        "voltage_max_V": 3.811855,
+        "voltage_span_V": 0.04800833333333321,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB20",
+        "position": 20,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB19",
+          "BB21"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_WHITE_HIGH",
+        "voltage_mean_V": 3.761638033010447,
+        "voltage_min_V": 3.7438113333333334,
+        "voltage_max_V": 3.7917099999999997,
+        "voltage_span_V": 0.04789866666666631,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB21",
+        "position": 21,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB20",
+          "BB22"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_WHITE_HIGH",
+        "voltage_mean_V": 3.7416895489311783,
+        "voltage_min_V": 3.723776,
+        "voltage_max_V": 3.771565,
+        "voltage_span_V": 0.04778899999999986,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB22",
+        "position": 22,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB21",
+          "BB23"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_WHITE_HIGH",
+        "voltage_mean_V": 3.734356291638826,
+        "voltage_min_V": 3.716331333333333,
+        "voltage_max_V": 3.763792,
+        "voltage_span_V": 0.04746066666666682,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB23",
+        "position": 23,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB22",
+          "BB24"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_WHITE_HIGH",
+        "voltage_mean_V": 3.727023034346473,
+        "voltage_min_V": 3.708886666666667,
+        "voltage_max_V": 3.7560189999999998,
+        "voltage_span_V": 0.04713233333333289,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB24",
+        "position": 24,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB23"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_WHITE_HIGH",
+        "voltage_mean_V": 3.719689777054121,
+        "voltage_min_V": 3.701442,
+        "voltage_max_V": 3.748246,
+        "voltage_span_V": 0.046803999999999846,
+        "state": "Active"
+      }
+    ]
+  },
+  {
+    "system_id": "BB_line_24_trial3",
+    "topology": "line",
+    "number_of_blocks": 24,
+    "power_supply_block": "BB1",
+    "phase_label": "NoLED5 steady",
+    "cluster1_command": "CMD_No_LED",
+    "cluster2_command": "CMD_No_LED",
+    "total_current_A": 0.552,
+    "feed_to_last_mean_drop_V": 0.2076550471311407,
+    "feed_to_last_min_drop_V": 0.29774799999999946,
+    "health_status": "Normal",
+    "blocks": [
+      {
+        "block_id": "BB1",
+        "position": 1,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB2"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.103851209016386,
+        "voltage_min_V": 5.069616,
+        "voltage_max_V": 5.123319,
+        "voltage_span_V": 0.0537030000000005,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB2",
+        "position": 2,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB1",
+          "BB3"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.085348452356553,
+        "voltage_min_V": 5.0466235,
+        "voltage_max_V": 5.108538,
+        "voltage_span_V": 0.061914500000000317,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB3",
+        "position": 3,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB2",
+          "BB4"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.06684569569672,
+        "voltage_min_V": 5.023631,
+        "voltage_max_V": 5.093757,
+        "voltage_span_V": 0.07012600000000013,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB4",
+        "position": 4,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB3",
+          "BB5"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.051733052254097,
+        "voltage_min_V": 5.004525666666667,
+        "voltage_max_V": 5.088556666666666,
+        "voltage_span_V": 0.08403099999999952,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB5",
+        "position": 5,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB4",
+          "BB6"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.0366204088114745,
+        "voltage_min_V": 4.985420333333333,
+        "voltage_max_V": 5.083356333333334,
+        "voltage_span_V": 0.09793600000000069,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB6",
+        "position": 6,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB5",
+          "BB7"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.021507765368852,
+        "voltage_min_V": 4.966315,
+        "voltage_max_V": 5.078156,
+        "voltage_span_V": 0.11184100000000008,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB7",
+        "position": 7,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB6",
+          "BB8"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.010621085724043,
+        "voltage_min_V": 4.952027,
+        "voltage_max_V": 5.0693969999999995,
+        "voltage_span_V": 0.11736999999999931,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB8",
+        "position": 8,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB7",
+          "BB9"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.999734406079236,
+        "voltage_min_V": 4.937739,
+        "voltage_max_V": 5.060638,
+        "voltage_span_V": 0.12289900000000031,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB9",
+        "position": 9,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB8",
+          "BB10"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.988847726434428,
+        "voltage_min_V": 4.923451,
+        "voltage_max_V": 5.051879,
+        "voltage_span_V": 0.12842799999999954,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB10",
+        "position": 10,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB9",
+          "BB11"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.978811880464483,
+        "voltage_min_V": 4.909710333333333,
+        "voltage_max_V": 5.038193,
+        "voltage_span_V": 0.12848266666666674,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB11",
+        "position": 11,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB10",
+          "BB12"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.968776034494538,
+        "voltage_min_V": 4.895969666666667,
+        "voltage_max_V": 5.024507,
+        "voltage_span_V": 0.12853733333333306,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB12",
+        "position": 12,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB11",
+          "BB13"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.958740188524593,
+        "voltage_min_V": 4.882229,
+        "voltage_max_V": 5.010821,
+        "voltage_span_V": 0.12859200000000026,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB13",
+        "position": 13,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB12",
+          "BB14"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.94996629815574,
+        "voltage_min_V": 4.869419333333333,
+        "voltage_max_V": 4.99719,
+        "voltage_span_V": 0.1277706666666667,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB14",
+        "position": 14,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB13",
+          "BB15"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.941192407786888,
+        "voltage_min_V": 4.8566096666666665,
+        "voltage_max_V": 4.9835590000000005,
+        "voltage_span_V": 0.12694933333333402,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB15",
+        "position": 15,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB14",
+          "BB16"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.932418517418035,
+        "voltage_min_V": 4.8438,
+        "voltage_max_V": 4.969928,
+        "voltage_span_V": 0.12612800000000046,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB16",
+        "position": 16,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB15",
+          "BB17"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.925702378756833,
+        "voltage_min_V": 4.833234666666667,
+        "voltage_max_V": 4.957501333333334,
+        "voltage_span_V": 0.12426666666666719,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB17",
+        "position": 17,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB16",
+          "BB18"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.918986240095631,
+        "voltage_min_V": 4.822669333333333,
+        "voltage_max_V": 4.945074666666667,
+        "voltage_span_V": 0.12240533333333392,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB18",
+        "position": 18,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB17",
+          "BB19"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.912270101434429,
+        "voltage_min_V": 4.812104,
+        "voltage_max_V": 4.932648,
+        "voltage_span_V": 0.12054400000000065,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB19",
+        "position": 19,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB18",
+          "BB20"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.908420474043719,
+        "voltage_min_V": 4.804549333333333,
+        "voltage_max_V": 4.9291990000000006,
+        "voltage_span_V": 0.12464966666666744,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB20",
+        "position": 20,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB19",
+          "BB21"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.90457084665301,
+        "voltage_min_V": 4.7969946666666665,
+        "voltage_max_V": 4.92575,
+        "voltage_span_V": 0.12875533333333333,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB21",
+        "position": 21,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB20",
+          "BB22"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.9007212192623,
+        "voltage_min_V": 4.78944,
+        "voltage_max_V": 4.922301,
+        "voltage_span_V": 0.13286100000000012,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB22",
+        "position": 22,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB21",
+          "BB23"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.899212866803282,
+        "voltage_min_V": 4.783582666666667,
+        "voltage_max_V": 4.920330333333333,
+        "voltage_span_V": 0.1367476666666665,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB23",
+        "position": 23,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB22",
+          "BB24"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.897704514344263,
+        "voltage_min_V": 4.777725333333334,
+        "voltage_max_V": 4.9183596666666665,
+        "voltage_span_V": 0.14063433333333286,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB24",
+        "position": 24,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB23"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.896196161885245,
+        "voltage_min_V": 4.771868,
+        "voltage_max_V": 4.916389,
+        "voltage_span_V": 0.14452099999999923,
+        "state": "Active"
+      }
+    ]
+  },
+  {
+    "system_id": "BB_line_24_trial3",
+    "topology": "line",
+    "number_of_blocks": 24,
+    "power_supply_block": "BB1",
+    "phase_label": "Task5 steady",
+    "cluster1_command": "CMD_LED_BLUE_HIGH",
+    "cluster2_command": "CMD_LED_WHITE_MED",
+    "total_current_A": 2.16,
+    "feed_to_last_mean_drop_V": 0.6205552757181447,
+    "feed_to_last_min_drop_V": 0.6119129999999995,
+    "health_status": "Warning",
+    "blocks": [
+      {
+        "block_id": "BB1",
+        "position": 1,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB2"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_BLUE_HIGH",
+        "voltage_mean_V": 4.911822424933207,
+        "voltage_min_V": 4.887485,
+        "voltage_max_V": 4.952355,
+        "voltage_span_V": 0.06486999999999998,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB2",
+        "position": 2,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB1",
+          "BB3"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_BLUE_HIGH",
+        "voltage_mean_V": 4.855946111305959,
+        "voltage_min_V": 4.8327145,
+        "voltage_max_V": 4.9001304999999995,
+        "voltage_span_V": 0.0674159999999997,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB3",
+        "position": 3,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB2",
+          "BB4"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_BLUE_HIGH",
+        "voltage_mean_V": 4.800069797678713,
+        "voltage_min_V": 4.777944,
+        "voltage_max_V": 4.847906,
+        "voltage_span_V": 0.0699620000000003,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB4",
+        "position": 4,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB3",
+          "BB5"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_BLUE_HIGH",
+        "voltage_mean_V": 4.753670748608345,
+        "voltage_min_V": 4.732069666666667,
+        "voltage_max_V": 4.800443666666666,
+        "voltage_span_V": 0.06837399999999949,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB5",
+        "position": 5,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB4",
+          "BB6"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_BLUE_HIGH",
+        "voltage_mean_V": 4.707271699537977,
+        "voltage_min_V": 4.686195333333333,
+        "voltage_max_V": 4.7529813333333335,
+        "voltage_span_V": 0.06678600000000046,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB6",
+        "position": 6,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB5",
+          "BB7"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_BLUE_HIGH",
+        "voltage_mean_V": 4.660872650467609,
+        "voltage_min_V": 4.640321,
+        "voltage_max_V": 4.705519,
+        "voltage_span_V": 0.06519799999999965,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB7",
+        "position": 7,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB6",
+          "BB8"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_BLUE_HIGH",
+        "voltage_mean_V": 4.628761093910046,
+        "voltage_min_V": 4.608844,
+        "voltage_max_V": 4.671469,
+        "voltage_span_V": 0.06262499999999971,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB8",
+        "position": 8,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB7",
+          "BB9"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_BLUE_HIGH",
+        "voltage_mean_V": 4.596649537352483,
+        "voltage_min_V": 4.577367,
+        "voltage_max_V": 4.6374189999999995,
+        "voltage_span_V": 0.06005199999999977,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB9",
+        "position": 9,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB8",
+          "BB10"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_BLUE_HIGH",
+        "voltage_mean_V": 4.56453798079492,
+        "voltage_min_V": 4.54589,
+        "voltage_max_V": 4.603369,
+        "voltage_span_V": 0.057478999999999836,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB10",
+        "position": 10,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB9",
+          "BB11"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_BLUE_HIGH",
+        "voltage_mean_V": 4.534554605906256,
+        "voltage_min_V": 4.516219333333333,
+        "voltage_max_V": 4.5750123333333335,
+        "voltage_span_V": 0.05879300000000054,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB11",
+        "position": 11,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB10",
+          "BB12"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_BLUE_HIGH",
+        "voltage_mean_V": 4.504571231017591,
+        "voltage_min_V": 4.486548666666667,
+        "voltage_max_V": 4.546655666666666,
+        "voltage_span_V": 0.060106999999999466,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB12",
+        "position": 12,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB11",
+          "BB13"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_BLUE_HIGH",
+        "voltage_mean_V": 4.474587856128927,
+        "voltage_min_V": 4.456878,
+        "voltage_max_V": 4.518299,
+        "voltage_span_V": 0.06142100000000017,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB13",
+        "position": 13,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB12",
+          "BB14"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_WHITE_MED",
+        "voltage_mean_V": 4.449151060426401,
+        "voltage_min_V": 4.431751333333333,
+        "voltage_max_V": 4.492625,
+        "voltage_span_V": 0.0608736666666676,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB14",
+        "position": 14,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB13",
+          "BB15"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_WHITE_MED",
+        "voltage_mean_V": 4.423714264723874,
+        "voltage_min_V": 4.406624666666667,
+        "voltage_max_V": 4.466951,
+        "voltage_span_V": 0.06032633333333326,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB15",
+        "position": 15,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB14",
+          "BB16"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_WHITE_MED",
+        "voltage_mean_V": 4.398277469021348,
+        "voltage_min_V": 4.381498,
+        "voltage_max_V": 4.441277,
+        "voltage_span_V": 0.05977900000000069,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB16",
+        "position": 16,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB15",
+          "BB17"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_WHITE_MED",
+        "voltage_mean_V": 4.379705111250257,
+        "voltage_min_V": 4.362831,
+        "voltage_max_V": 4.424416333333333,
+        "voltage_span_V": 0.06158533333333338,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB17",
+        "position": 17,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB16",
+          "BB18"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_WHITE_MED",
+        "voltage_mean_V": 4.361132753479166,
+        "voltage_min_V": 4.344164,
+        "voltage_max_V": 4.407555666666667,
+        "voltage_span_V": 0.06339166666666696,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB18",
+        "position": 18,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB17",
+          "BB19"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_WHITE_MED",
+        "voltage_mean_V": 4.342560395708075,
+        "voltage_min_V": 4.325497,
+        "voltage_max_V": 4.390695,
+        "voltage_span_V": 0.06519799999999965,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB19",
+        "position": 19,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB18",
+          "BB20"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_WHITE_MED",
+        "voltage_mean_V": 4.330619182197727,
+        "voltage_min_V": 4.313837,
+        "voltage_max_V": 4.381443666666667,
+        "voltage_span_V": 0.06760666666666637,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB20",
+        "position": 20,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB19",
+          "BB21"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_WHITE_MED",
+        "voltage_mean_V": 4.318677968687378,
+        "voltage_min_V": 4.302177,
+        "voltage_max_V": 4.3721923333333335,
+        "voltage_span_V": 0.0700153333333331,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB21",
+        "position": 21,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB20",
+          "BB22"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_WHITE_MED",
+        "voltage_mean_V": 4.30673675517703,
+        "voltage_min_V": 4.290517,
+        "voltage_max_V": 4.362941,
+        "voltage_span_V": 0.07242399999999982,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB22",
+        "position": 22,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB21",
+          "BB23"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_WHITE_MED",
+        "voltage_mean_V": 4.301580219856374,
+        "voltage_min_V": 4.285535333333334,
+        "voltage_max_V": 4.360258666666667,
+        "voltage_span_V": 0.07472333333333303,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB23",
+        "position": 23,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB22",
+          "BB24"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_WHITE_MED",
+        "voltage_mean_V": 4.296423684535718,
+        "voltage_min_V": 4.280553666666667,
+        "voltage_max_V": 4.357576333333333,
+        "voltage_span_V": 0.07702266666666624,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB24",
+        "position": 24,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB23"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_WHITE_MED",
+        "voltage_mean_V": 4.291267149215062,
+        "voltage_min_V": 4.275572,
+        "voltage_max_V": 4.354894,
+        "voltage_span_V": 0.07932199999999945,
+        "state": "Active"
+      }
+    ]
+  },
+  {
+    "system_id": "BB_line_24_trial3",
+    "topology": "line",
+    "number_of_blocks": 24,
+    "power_supply_block": "BB1",
+    "phase_label": "NoLED6 steady",
+    "cluster1_command": "CMD_No_LED",
+    "cluster2_command": "CMD_No_LED",
+    "total_current_A": 0.552,
+    "feed_to_last_mean_drop_V": 0.19167047950818983,
+    "feed_to_last_min_drop_V": 0.2082429999999995,
+    "health_status": "Normal",
+    "blocks": [
+      {
+        "block_id": "BB1",
+        "position": 1,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB2"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.108388919057371,
+        "voltage_min_V": 5.075856,
+        "voltage_max_V": 5.127589,
+        "voltage_span_V": 0.05173300000000047,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB2",
+        "position": 2,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB1",
+          "BB3"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.09079456762295,
+        "voltage_min_V": 5.054342,
+        "voltage_max_V": 5.109195,
+        "voltage_span_V": 0.054852999999999597,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB3",
+        "position": 3,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB2",
+          "BB4"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.07320021618853,
+        "voltage_min_V": 5.032828,
+        "voltage_max_V": 5.090801,
+        "voltage_span_V": 0.05797299999999961,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB4",
+        "position": 4,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB3",
+          "BB5"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.058682394467217,
+        "voltage_min_V": 5.016843000000001,
+        "voltage_max_V": 5.076294,
+        "voltage_span_V": 0.059450999999999254,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB5",
+        "position": 5,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB4",
+          "BB6"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.044164572745904,
+        "voltage_min_V": 5.000858,
+        "voltage_max_V": 5.061787,
+        "voltage_span_V": 0.06092899999999979,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB6",
+        "position": 6,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB5",
+          "BB7"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.0296467510245915,
+        "voltage_min_V": 4.984873,
+        "voltage_max_V": 5.04728,
+        "voltage_span_V": 0.062406999999999435,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB7",
+        "position": 7,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB6",
+          "BB8"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.019701353483609,
+        "voltage_min_V": 4.972117666666667,
+        "voltage_max_V": 5.037645333333333,
+        "voltage_span_V": 0.0655276666666662,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB8",
+        "position": 8,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB7",
+          "BB9"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.009755955942626,
+        "voltage_min_V": 4.959362333333334,
+        "voltage_max_V": 5.028010666666667,
+        "voltage_span_V": 0.06864833333333298,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB9",
+        "position": 9,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB8",
+          "BB10"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.999810558401643,
+        "voltage_min_V": 4.946607,
+        "voltage_max_V": 5.018376,
+        "voltage_span_V": 0.07176899999999975,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB10",
+        "position": 10,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB9",
+          "BB11"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.990698105874318,
+        "voltage_min_V": 4.934563666666667,
+        "voltage_max_V": 5.008850666666667,
+        "voltage_span_V": 0.07428699999999999,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB11",
+        "position": 11,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB10",
+          "BB12"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.981585653346993,
+        "voltage_min_V": 4.922520333333334,
+        "voltage_max_V": 4.999325333333333,
+        "voltage_span_V": 0.07680499999999935,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB12",
+        "position": 12,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB11",
+          "BB13"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.972473200819668,
+        "voltage_min_V": 4.910477,
+        "voltage_max_V": 4.9898,
+        "voltage_span_V": 0.07932299999999959,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB13",
+        "position": 13,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB12",
+          "BB14"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.964746333333331,
+        "voltage_min_V": 4.903086666666667,
+        "voltage_max_V": 4.981150333333333,
+        "voltage_span_V": 0.07806366666666609,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB14",
+        "position": 14,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB13",
+          "BB15"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.957019465846993,
+        "voltage_min_V": 4.895696333333333,
+        "voltage_max_V": 4.972500666666667,
+        "voltage_span_V": 0.07680433333333347,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB15",
+        "position": 15,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB14",
+          "BB16"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.949292598360655,
+        "voltage_min_V": 4.888306,
+        "voltage_max_V": 4.963851,
+        "voltage_span_V": 0.07554499999999997,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB16",
+        "position": 16,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB15",
+          "BB17"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.943644845286883,
+        "voltage_min_V": 4.883871666666667,
+        "voltage_max_V": 4.958212666666666,
+        "voltage_span_V": 0.07434099999999955,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB17",
+        "position": 17,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB16",
+          "BB18"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.93799709221311,
+        "voltage_min_V": 4.879437333333334,
+        "voltage_max_V": 4.952574333333334,
+        "voltage_span_V": 0.07313700000000001,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB18",
+        "position": 18,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB17",
+          "BB19"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.932349339139338,
+        "voltage_min_V": 4.875003,
+        "voltage_max_V": 4.946936,
+        "voltage_span_V": 0.07193299999999958,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB19",
+        "position": 19,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB18",
+          "BB20"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.928753288592894,
+        "voltage_min_V": 4.872813333333333,
+        "voltage_max_V": 4.943925,
+        "voltage_span_V": 0.0711116666666669,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB20",
+        "position": 20,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB19",
+          "BB21"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.925157238046451,
+        "voltage_min_V": 4.870623666666667,
+        "voltage_max_V": 4.940914,
+        "voltage_span_V": 0.07029033333333334,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB21",
+        "position": 21,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB20",
+          "BB22"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.921561187500006,
+        "voltage_min_V": 4.868434,
+        "voltage_max_V": 4.937903,
+        "voltage_span_V": 0.06946900000000067,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB22",
+        "position": 22,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB21",
+          "BB23"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.919946938183065,
+        "voltage_min_V": 4.868160333333333,
+        "voltage_max_V": 4.936315666666667,
+        "voltage_span_V": 0.06815533333333423,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB23",
+        "position": 23,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB22",
+          "BB24"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.918332688866123,
+        "voltage_min_V": 4.867886666666667,
+        "voltage_max_V": 4.934728333333333,
+        "voltage_span_V": 0.06684166666666602,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB24",
+        "position": 24,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB23"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.916718439549181,
+        "voltage_min_V": 4.867613,
+        "voltage_max_V": 4.933141,
+        "voltage_span_V": 0.06552799999999959,
+        "state": "Active"
+      }
+    ]
+  },
+  {
+    "system_id": "BB_line_24_trial3",
+    "topology": "line",
+    "number_of_blocks": 24,
+    "power_supply_block": "BB1",
+    "phase_label": "Task6 steady",
+    "cluster1_command": "CMD_LED_WHITE_MED",
+    "cluster2_command": "CMD_LED_RED_HIGH",
+    "total_current_A": 2.148,
+    "feed_to_last_mean_drop_V": 0.5650867272879108,
+    "feed_to_last_min_drop_V": 0.5644520000000002,
+    "health_status": "Warning",
+    "blocks": [
+      {
+        "block_id": "BB1",
+        "position": 1,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB2"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_WHITE_MED",
+        "voltage_mean_V": 4.919462425016722,
+        "voltage_min_V": 4.896682,
+        "voltage_max_V": 4.957611,
+        "voltage_span_V": 0.06092899999999979,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB2",
+        "position": 2,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB1",
+          "BB3"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_WHITE_MED",
+        "voltage_mean_V": 4.865537905143642,
+        "voltage_min_V": 4.843225,
+        "voltage_max_V": 4.907439,
+        "voltage_span_V": 0.06421399999999977,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB3",
+        "position": 3,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB2",
+          "BB4"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_WHITE_MED",
+        "voltage_mean_V": 4.811613385270561,
+        "voltage_min_V": 4.789768,
+        "voltage_max_V": 4.857267,
+        "voltage_span_V": 0.06749900000000064,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB4",
+        "position": 4,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB3",
+          "BB5"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_WHITE_MED",
+        "voltage_mean_V": 4.767860066521949,
+        "voltage_min_V": 4.746795,
+        "voltage_max_V": 4.815169666666667,
+        "voltage_span_V": 0.06837466666666714,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB5",
+        "position": 5,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB4",
+          "BB6"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_WHITE_MED",
+        "voltage_mean_V": 4.724106747773337,
+        "voltage_min_V": 4.703822,
+        "voltage_max_V": 4.773072333333333,
+        "voltage_span_V": 0.06925033333333364,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB6",
+        "position": 6,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB5",
+          "BB7"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_WHITE_MED",
+        "voltage_mean_V": 4.680353429024725,
+        "voltage_min_V": 4.660849,
+        "voltage_max_V": 4.730975,
+        "voltage_span_V": 0.07012600000000013,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB7",
+        "position": 7,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB6",
+          "BB8"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_WHITE_MED",
+        "voltage_mean_V": 4.650983446504123,
+        "voltage_min_V": 4.6320543333333335,
+        "voltage_max_V": 4.701413666666666,
+        "voltage_span_V": 0.06935933333333288,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB8",
+        "position": 8,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB7",
+          "BB9"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_WHITE_MED",
+        "voltage_mean_V": 4.62161346398352,
+        "voltage_min_V": 4.603259666666666,
+        "voltage_max_V": 4.671852333333334,
+        "voltage_span_V": 0.06859266666666741,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB9",
+        "position": 9,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB8",
+          "BB10"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_WHITE_MED",
+        "voltage_mean_V": 4.592243481462917,
+        "voltage_min_V": 4.574465,
+        "voltage_max_V": 4.642291,
+        "voltage_span_V": 0.06782600000000016,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB10",
+        "position": 10,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB9",
+          "BB11"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_WHITE_MED",
+        "voltage_mean_V": 4.565809704854132,
+        "voltage_min_V": 4.548188666666666,
+        "voltage_max_V": 4.613332333333333,
+        "voltage_span_V": 0.06514366666666671,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB11",
+        "position": 11,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB10",
+          "BB12"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_WHITE_MED",
+        "voltage_mean_V": 4.539375928245348,
+        "voltage_min_V": 4.521912333333334,
+        "voltage_max_V": 4.584373666666667,
+        "voltage_span_V": 0.06246133333333326,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB12",
+        "position": 12,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB11",
+          "BB13"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_WHITE_MED",
+        "voltage_mean_V": 4.512942151636563,
+        "voltage_min_V": 4.495636,
+        "voltage_max_V": 4.555415,
+        "voltage_span_V": 0.059778999999999805,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB13",
+        "position": 13,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB12",
+          "BB14"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.490844373608296,
+        "voltage_min_V": 4.468812333333333,
+        "voltage_max_V": 4.53308,
+        "voltage_span_V": 0.06426766666666683,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB14",
+        "position": 14,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB13",
+          "BB15"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.468746595580031,
+        "voltage_min_V": 4.441988666666667,
+        "voltage_max_V": 4.510745,
+        "voltage_span_V": 0.06875633333333298,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB15",
+        "position": 15,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB14",
+          "BB16"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.446648817551765,
+        "voltage_min_V": 4.415165,
+        "voltage_max_V": 4.48841,
+        "voltage_span_V": 0.073245,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB16",
+        "position": 16,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB15",
+          "BB17"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.430657882292369,
+        "voltage_min_V": 4.398030666666667,
+        "voltage_max_V": 4.473082,
+        "voltage_span_V": 0.07505133333333269,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB17",
+        "position": 17,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB16",
+          "BB18"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.4146669470329725,
+        "voltage_min_V": 4.380896333333333,
+        "voltage_max_V": 4.457754,
+        "voltage_span_V": 0.07685766666666716,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB18",
+        "position": 18,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB17",
+          "BB19"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.398676011773577,
+        "voltage_min_V": 4.363762,
+        "voltage_max_V": 4.442426,
+        "voltage_span_V": 0.07866399999999985,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB19",
+        "position": 19,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB18",
+          "BB20"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.38839649337567,
+        "voltage_min_V": 4.354948333333334,
+        "voltage_max_V": 4.432846333333334,
+        "voltage_span_V": 0.07789800000000024,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB20",
+        "position": 20,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB19",
+          "BB21"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.378116974977764,
+        "voltage_min_V": 4.346134666666667,
+        "voltage_max_V": 4.423266666666667,
+        "voltage_span_V": 0.07713199999999976,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB21",
+        "position": 21,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB20",
+          "BB22"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.367837456579857,
+        "voltage_min_V": 4.337321,
+        "voltage_max_V": 4.413687,
+        "voltage_span_V": 0.07636600000000016,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB22",
+        "position": 22,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB21",
+          "BB23"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.363350203629508,
+        "voltage_min_V": 4.335624,
+        "voltage_max_V": 4.409964333333334,
+        "voltage_span_V": 0.07434033333333367,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB23",
+        "position": 23,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB22",
+          "BB24"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.35886295067916,
+        "voltage_min_V": 4.333927,
+        "voltage_max_V": 4.406241666666666,
+        "voltage_span_V": 0.0723146666666663,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB24",
+        "position": 24,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB23"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_RED_HIGH",
+        "voltage_mean_V": 4.354375697728811,
+        "voltage_min_V": 4.33223,
+        "voltage_max_V": 4.402519,
+        "voltage_span_V": 0.07028899999999982,
+        "state": "Active"
+      }
+    ]
+  },
+  {
+    "system_id": "BB_line_24_trial3",
+    "topology": "line",
+    "number_of_blocks": 24,
+    "power_supply_block": "BB1",
+    "phase_label": "NoLED7 steady",
+    "cluster1_command": "CMD_No_LED",
+    "cluster2_command": "CMD_No_LED",
+    "total_current_A": 0.552,
+    "feed_to_last_mean_drop_V": 0.19164438831966635,
+    "feed_to_last_min_drop_V": 0.2069289999999997,
+    "health_status": "Normal",
+    "blocks": [
+      {
+        "block_id": "BB1",
+        "position": 1,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB2"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.108095622950815,
+        "voltage_min_V": 5.082097,
+        "voltage_max_V": 5.130052,
+        "voltage_span_V": 0.04795499999999997,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB2",
+        "position": 2,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB1",
+          "BB3"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.0904347259221305,
+        "voltage_min_V": 5.0637035,
+        "voltage_max_V": 5.110509,
+        "voltage_span_V": 0.0468055000000005,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB3",
+        "position": 3,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB2",
+          "BB4"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.072773828893446,
+        "voltage_min_V": 5.04531,
+        "voltage_max_V": 5.090966,
+        "voltage_span_V": 0.04565600000000014,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB4",
+        "position": 4,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB3",
+          "BB5"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.058254771857928,
+        "voltage_min_V": 5.030419666666666,
+        "voltage_max_V": 5.07624,
+        "voltage_span_V": 0.04582033333333424,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB5",
+        "position": 5,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB4",
+          "BB6"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.043735714822408,
+        "voltage_min_V": 5.015529333333333,
+        "voltage_max_V": 5.061514,
+        "voltage_span_V": 0.04598466666666656,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB6",
+        "position": 6,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB5",
+          "BB7"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.02921665778689,
+        "voltage_min_V": 5.000639,
+        "voltage_max_V": 5.046788,
+        "voltage_span_V": 0.04614900000000066,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB7",
+        "position": 7,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB6",
+          "BB8"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.019378394125688,
+        "voltage_min_V": 4.988978666666666,
+        "voltage_max_V": 5.036551,
+        "voltage_span_V": 0.047572333333333994,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB8",
+        "position": 8,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB7",
+          "BB9"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.009540130464487,
+        "voltage_min_V": 4.977318333333334,
+        "voltage_max_V": 5.026314,
+        "voltage_span_V": 0.04899566666666644,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB9",
+        "position": 9,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB8",
+          "BB10"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.999701866803285,
+        "voltage_min_V": 4.965658,
+        "voltage_max_V": 5.016077,
+        "voltage_span_V": 0.05041899999999977,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB10",
+        "position": 10,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB9",
+          "BB11"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.990619863387981,
+        "voltage_min_V": 4.9555853333333335,
+        "voltage_max_V": 5.0068253333333335,
+        "voltage_span_V": 0.05123999999999995,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB11",
+        "position": 11,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB10",
+          "BB12"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.981537859972677,
+        "voltage_min_V": 4.945512666666667,
+        "voltage_max_V": 4.997573666666667,
+        "voltage_span_V": 0.052061000000000135,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB12",
+        "position": 12,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB11",
+          "BB13"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.9724558565573735,
+        "voltage_min_V": 4.93544,
+        "voltage_max_V": 4.988322,
+        "voltage_span_V": 0.05288200000000032,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB13",
+        "position": 13,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB12",
+          "BB14"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.964674075819671,
+        "voltage_min_V": 4.927995,
+        "voltage_max_V": 4.980001,
+        "voltage_span_V": 0.05200599999999955,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB14",
+        "position": 14,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB13",
+          "BB15"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.956892295081969,
+        "voltage_min_V": 4.9205499999999995,
+        "voltage_max_V": 4.97168,
+        "voltage_span_V": 0.051130000000000564,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB15",
+        "position": 15,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB14",
+          "BB16"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.949110514344267,
+        "voltage_min_V": 4.913105,
+        "voltage_max_V": 4.963359,
+        "voltage_span_V": 0.0502539999999998,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB16",
+        "position": 16,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB15",
+          "BB17"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.943429614412573,
+        "voltage_min_V": 4.907794666666667,
+        "voltage_max_V": 4.957775,
+        "voltage_span_V": 0.04998033333333307,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB17",
+        "position": 17,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB16",
+          "BB18"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.93774871448088,
+        "voltage_min_V": 4.902484333333333,
+        "voltage_max_V": 4.952191,
+        "voltage_span_V": 0.04970666666666723,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB18",
+        "position": 18,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB17",
+          "BB19"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.932067814549186,
+        "voltage_min_V": 4.897174,
+        "voltage_max_V": 4.946607,
+        "voltage_span_V": 0.049433000000000504,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB19",
+        "position": 19,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB18",
+          "BB20"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.928447144467217,
+        "voltage_min_V": 4.893342,
+        "voltage_max_V": 4.942939333333333,
+        "voltage_span_V": 0.049597333333333715,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB20",
+        "position": 20,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB19",
+          "BB21"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.924826474385248,
+        "voltage_min_V": 4.8895100000000005,
+        "voltage_max_V": 4.9392716666666665,
+        "voltage_span_V": 0.04976166666666604,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB21",
+        "position": 21,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB20",
+          "BB22"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.921205804303279,
+        "voltage_min_V": 4.885678,
+        "voltage_max_V": 4.935604,
+        "voltage_span_V": 0.04992599999999925,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB22",
+        "position": 22,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB21",
+          "BB23"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.919620947745902,
+        "voltage_min_V": 4.882174666666667,
+        "voltage_max_V": 4.9343449999999995,
+        "voltage_span_V": 0.05217033333333276,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB23",
+        "position": 23,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB22",
+          "BB24"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.918036091188525,
+        "voltage_min_V": 4.878671333333334,
+        "voltage_max_V": 4.933086,
+        "voltage_span_V": 0.05441466666666628,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB24",
+        "position": 24,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB23"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.916451234631149,
+        "voltage_min_V": 4.875168,
+        "voltage_max_V": 4.931827,
+        "voltage_span_V": 0.05665899999999979,
+        "state": "Active"
+      }
+    ]
+  },
+  {
+    "system_id": "BB_line_24_trial3",
+    "topology": "line",
+    "number_of_blocks": 24,
+    "power_supply_block": "BB1",
+    "phase_label": "Task7 steady",
+    "cluster1_command": "CMD_LED_WHITE_MED",
+    "cluster2_command": "CMD_LED_BLUE_MED",
+    "total_current_A": 1.92,
+    "feed_to_last_mean_drop_V": 0.41589272872997185,
+    "feed_to_last_min_drop_V": 0.42912900000000054,
+    "health_status": "Normal",
+    "blocks": [
+      {
+        "block_id": "BB1",
+        "position": 1,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB2"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_WHITE_MED",
+        "voltage_mean_V": 4.971759705610336,
+        "voltage_min_V": 4.939217,
+        "voltage_max_V": 5.129724,
+        "voltage_span_V": 0.1905070000000002,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB2",
+        "position": 2,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB1",
+          "BB3"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_WHITE_MED",
+        "voltage_mean_V": 4.9282455864287735,
+        "voltage_min_V": 4.894711,
+        "voltage_max_V": 5.1107555,
+        "voltage_span_V": 0.21604449999999975,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB3",
+        "position": 3,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB2",
+          "BB4"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_WHITE_MED",
+        "voltage_mean_V": 4.884731467247211,
+        "voltage_min_V": 4.850205,
+        "voltage_max_V": 5.091787,
+        "voltage_span_V": 0.24158200000000019,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB4",
+        "position": 4,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB3",
+          "BB5"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_WHITE_MED",
+        "voltage_mean_V": 4.850492643058985,
+        "voltage_min_V": 4.815005333333334,
+        "voltage_max_V": 5.077006333333333,
+        "voltage_span_V": 0.2620009999999997,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB5",
+        "position": 5,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB4",
+          "BB6"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_WHITE_MED",
+        "voltage_mean_V": 4.8162538188707575,
+        "voltage_min_V": 4.779805666666666,
+        "voltage_max_V": 5.0622256666666665,
+        "voltage_span_V": 0.2824200000000001,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB6",
+        "position": 6,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB5",
+          "BB7"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_WHITE_MED",
+        "voltage_mean_V": 4.782014994682531,
+        "voltage_min_V": 4.744606,
+        "voltage_max_V": 5.047445,
+        "voltage_span_V": 0.30283899999999964,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB7",
+        "position": 7,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB6",
+          "BB8"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_WHITE_MED",
+        "voltage_mean_V": 4.76003746842892,
+        "voltage_min_V": 4.721559,
+        "voltage_max_V": 5.0373719999999995,
+        "voltage_span_V": 0.31581299999999946,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB8",
+        "position": 8,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB7",
+          "BB9"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_WHITE_MED",
+        "voltage_mean_V": 4.738059942175309,
+        "voltage_min_V": 4.698512,
+        "voltage_max_V": 5.027299,
+        "voltage_span_V": 0.32878700000000016,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB9",
+        "position": 9,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB8",
+          "BB10"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_WHITE_MED",
+        "voltage_mean_V": 4.716082415921698,
+        "voltage_min_V": 4.675465,
+        "voltage_max_V": 5.017226,
+        "voltage_span_V": 0.341761,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB10",
+        "position": 10,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB9",
+          "BB11"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_WHITE_MED",
+        "voltage_mean_V": 4.6975162198417575,
+        "voltage_min_V": 4.6568526666666665,
+        "voltage_max_V": 5.007481666666667,
+        "voltage_span_V": 0.3506290000000005,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB11",
+        "position": 11,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB10",
+          "BB12"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_WHITE_MED",
+        "voltage_mean_V": 4.678950023761817,
+        "voltage_min_V": 4.638240333333333,
+        "voltage_max_V": 4.997737333333333,
+        "voltage_span_V": 0.3594970000000002,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB12",
+        "position": 12,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB11",
+          "BB13"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_WHITE_MED",
+        "voltage_mean_V": 4.660383827681876,
+        "voltage_min_V": 4.619628,
+        "voltage_max_V": 4.987993,
+        "voltage_span_V": 0.3683650000000007,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB13",
+        "position": 13,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB12",
+          "BB14"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_BLUE_MED",
+        "voltage_mean_V": 4.645824952913072,
+        "voltage_min_V": 4.604628666666667,
+        "voltage_max_V": 4.980931333333333,
+        "voltage_span_V": 0.3763026666666667,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB14",
+        "position": 14,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB13",
+          "BB15"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_BLUE_MED",
+        "voltage_mean_V": 4.631266078144267,
+        "voltage_min_V": 4.589629333333333,
+        "voltage_max_V": 4.973869666666667,
+        "voltage_span_V": 0.3842403333333344,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB15",
+        "position": 15,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB14",
+          "BB16"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_BLUE_MED",
+        "voltage_mean_V": 4.616707203375463,
+        "voltage_min_V": 4.57463,
+        "voltage_max_V": 4.966808,
+        "voltage_span_V": 0.39217800000000036,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB16",
+        "position": 16,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB15",
+          "BB17"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_BLUE_MED",
+        "voltage_mean_V": 4.606159038224421,
+        "voltage_min_V": 4.563517,
+        "voltage_max_V": 4.961278666666667,
+        "voltage_span_V": 0.3977616666666668,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB17",
+        "position": 17,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB16",
+          "BB18"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_BLUE_MED",
+        "voltage_mean_V": 4.595610873073379,
+        "voltage_min_V": 4.552404,
+        "voltage_max_V": 4.955749333333333,
+        "voltage_span_V": 0.4033453333333332,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB18",
+        "position": 18,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB17",
+          "BB19"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_BLUE_MED",
+        "voltage_mean_V": 4.5850627079223365,
+        "voltage_min_V": 4.541291,
+        "voltage_max_V": 4.95022,
+        "voltage_span_V": 0.40892899999999965,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB19",
+        "position": 19,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB18",
+          "BB20"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_BLUE_MED",
+        "voltage_mean_V": 4.578299095406917,
+        "voltage_min_V": 4.533901,
+        "voltage_max_V": 4.945512333333333,
+        "voltage_span_V": 0.4116113333333331,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB20",
+        "position": 20,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB19",
+          "BB21"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_BLUE_MED",
+        "voltage_mean_V": 4.571535482891499,
+        "voltage_min_V": 4.526511,
+        "voltage_max_V": 4.940804666666667,
+        "voltage_span_V": 0.41429366666666656,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB21",
+        "position": 21,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB20",
+          "BB22"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_BLUE_MED",
+        "voltage_mean_V": 4.56477187037608,
+        "voltage_min_V": 4.519121,
+        "voltage_max_V": 4.936097,
+        "voltage_span_V": 0.416976,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB22",
+        "position": 22,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB21",
+          "BB23"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_BLUE_MED",
+        "voltage_mean_V": 4.561803572544175,
+        "voltage_min_V": 4.51611,
+        "voltage_max_V": 4.9344,
+        "voltage_span_V": 0.41828999999999983,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB23",
+        "position": 23,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB22",
+          "BB24"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_LED_BLUE_MED",
+        "voltage_mean_V": 4.558835274712269,
+        "voltage_min_V": 4.5130989999999995,
+        "voltage_max_V": 4.932703,
+        "voltage_span_V": 0.41960400000000053,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB24",
+        "position": 24,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB23"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_LED_BLUE_MED",
+        "voltage_mean_V": 4.555866976880364,
+        "voltage_min_V": 4.510088,
+        "voltage_max_V": 4.931006,
+        "voltage_span_V": 0.42091800000000035,
+        "state": "Active"
+      }
+    ]
+  },
+  {
+    "system_id": "BB_line_24_trial3",
+    "topology": "line",
+    "number_of_blocks": 24,
+    "power_supply_block": "BB1",
+    "phase_label": "Final_NoLED steady",
+    "cluster1_command": "CMD_No_LED",
+    "cluster2_command": "CMD_No_LED",
+    "total_current_A": 0.552,
+    "feed_to_last_mean_drop_V": 0.19030426832597236,
+    "feed_to_last_min_drop_V": 0.19083500000000075,
+    "health_status": "Normal",
+    "blocks": [
+      {
+        "block_id": "BB1",
+        "position": 1,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB2"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.108622507988792,
+        "voltage_min_V": 5.091294,
+        "voltage_max_V": 5.131202,
+        "voltage_span_V": 0.03990799999999961,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB2",
+        "position": 2,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB1",
+          "BB3"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.091117267282217,
+        "voltage_min_V": 5.0747065,
+        "voltage_max_V": 5.1131364999999995,
+        "voltage_span_V": 0.038429999999999964,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB3",
+        "position": 3,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB2",
+          "BB4"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.073612026575643,
+        "voltage_min_V": 5.058119,
+        "voltage_max_V": 5.095071,
+        "voltage_span_V": 0.03695200000000032,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB4",
+        "position": 4,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB3",
+          "BB5"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.059240621865368,
+        "voltage_min_V": 5.044214333333333,
+        "voltage_max_V": 5.081385333333333,
+        "voltage_span_V": 0.03717100000000073,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB5",
+        "position": 5,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB4",
+          "BB6"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.044869217155092,
+        "voltage_min_V": 5.030309666666667,
+        "voltage_max_V": 5.067699666666666,
+        "voltage_span_V": 0.03738999999999937,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB6",
+        "position": 6,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB5",
+          "BB7"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.030497812444818,
+        "voltage_min_V": 5.016405,
+        "voltage_max_V": 5.054014,
+        "voltage_span_V": 0.03760899999999978,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB7",
+        "position": 7,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB6",
+          "BB8"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.02074249203802,
+        "voltage_min_V": 5.005401666666667,
+        "voltage_max_V": 5.042901,
+        "voltage_span_V": 0.037499333333332885,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB8",
+        "position": 8,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB7",
+          "BB9"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.010987171631223,
+        "voltage_min_V": 4.994398333333333,
+        "voltage_max_V": 5.031788,
+        "voltage_span_V": 0.037389666666666876,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB9",
+        "position": 9,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB8",
+          "BB10"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 5.001231851224426,
+        "voltage_min_V": 4.983395,
+        "voltage_max_V": 5.020675,
+        "voltage_span_V": 0.03727999999999998,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB10",
+        "position": 10,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB9",
+          "BB11"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.992198928623048,
+        "voltage_min_V": 4.974964333333333,
+        "voltage_max_V": 5.011477999999999,
+        "voltage_span_V": 0.03651366666666611,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB11",
+        "position": 11,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB10",
+          "BB12"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.98316600602167,
+        "voltage_min_V": 4.966533666666667,
+        "voltage_max_V": 5.002281,
+        "voltage_span_V": 0.03574733333333313,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB12",
+        "position": 12,
+        "cluster": "Cluster1",
+        "neighbors": [
+          "BB11",
+          "BB13"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.974133083420292,
+        "voltage_min_V": 4.958103,
+        "voltage_max_V": 4.993084,
+        "voltage_span_V": 0.03498099999999926,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB13",
+        "position": 13,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB12",
+          "BB14"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.966354753646456,
+        "voltage_min_V": 4.950001,
+        "voltage_max_V": 4.986569666666666,
+        "voltage_span_V": 0.036568666666665806,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB14",
+        "position": 14,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB13",
+          "BB15"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.958576423872621,
+        "voltage_min_V": 4.941899,
+        "voltage_max_V": 4.9800553333333335,
+        "voltage_span_V": 0.03815633333333324,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB15",
+        "position": 15,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB14",
+          "BB16"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.9507980940987855,
+        "voltage_min_V": 4.933797,
+        "voltage_max_V": 4.973541,
+        "voltage_span_V": 0.03974399999999978,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB16",
+        "position": 16,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB15",
+          "BB17"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.945176854650082,
+        "voltage_min_V": 4.928323,
+        "voltage_max_V": 4.968066666666667,
+        "voltage_span_V": 0.03974366666666729,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB17",
+        "position": 17,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB16",
+          "BB18"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.939555615201379,
+        "voltage_min_V": 4.922849,
+        "voltage_max_V": 4.962592333333333,
+        "voltage_span_V": 0.03974333333333302,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB18",
+        "position": 18,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB17",
+          "BB19"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.933934375752676,
+        "voltage_min_V": 4.917375,
+        "voltage_max_V": 4.957118,
+        "voltage_span_V": 0.03974300000000053,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB19",
+        "position": 19,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB18",
+          "BB20"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.930343694259324,
+        "voltage_min_V": 4.913214333333333,
+        "voltage_max_V": 4.953012333333334,
+        "voltage_span_V": 0.03979800000000022,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB20",
+        "position": 20,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB19",
+          "BB21"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.926753012765972,
+        "voltage_min_V": 4.909053666666667,
+        "voltage_max_V": 4.948906666666667,
+        "voltage_span_V": 0.039852999999999916,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB21",
+        "position": 21,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB20",
+          "BB22"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.9231623312726205,
+        "voltage_min_V": 4.904893,
+        "voltage_max_V": 4.944801,
+        "voltage_span_V": 0.03990799999999961,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB22",
+        "position": 22,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB21",
+          "BB23"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.921547634069354,
+        "voltage_min_V": 4.903415,
+        "voltage_max_V": 4.942337666666667,
+        "voltage_span_V": 0.038922666666667105,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB23",
+        "position": 23,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB22",
+          "BB24"
+        ],
+        "observed": false,
+        "inferred": true,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.919932936866086,
+        "voltage_min_V": 4.901937,
+        "voltage_max_V": 4.939874333333333,
+        "voltage_span_V": 0.03793733333333282,
+        "state": "Active"
+      },
+      {
+        "block_id": "BB24",
+        "position": 24,
+        "cluster": "Cluster2",
+        "neighbors": [
+          "BB23"
+        ],
+        "observed": true,
+        "inferred": false,
+        "command": "CMD_No_LED",
+        "voltage_mean_V": 4.91831823966282,
+        "voltage_min_V": 4.900459,
+        "voltage_max_V": 4.937411,
+        "voltage_span_V": 0.03695200000000032,
+        "state": "Active"
+      }
+    ]
+  }
+]
